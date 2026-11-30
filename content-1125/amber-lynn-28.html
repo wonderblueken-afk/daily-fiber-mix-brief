@@ -173,6 +173,11 @@ footer{padding:48px 0 60px;text-align:center;color:var(--ink3);font-size:.85rem}
     .xmas-tree.tr{right:-8px}
   }
   @media(prefers-reduced-motion:reduce){.xmas-snow{display:none}}
+
+  /* ===== XMAS LANG FIX: ticker follows the language switch ===== */
+  .chal-track .t-en{display:none}
+  [data-lang="en"] .chal-track .t-en{display:inline-block}
+  [data-lang="en"] .chal-track .t-es{display:none}
 </style>
 </head>
 <body data-lang="es">
