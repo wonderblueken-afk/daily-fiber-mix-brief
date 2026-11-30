@@ -118,15 +118,71 @@ footer{padding:48px 0 60px;text-align:center;color:var(--ink3);font-size:.85rem}
 @keyframes chalmarq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .chal-btn{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:800;color:#1F7A4F;background:#fff;border-radius:999px;padding:8px 16px;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,.2);white-space:nowrap}
 .chal-btn svg{width:14px;height:14px}
+
+  /* ===== XMAS LAYER ===== */
+  :root{--xmas-pine:#0E4D2E;--xmas-pine-d:#08301C;--xmas-red:#C5283D;--xmas-gold:#F5A623}
+
+  .xmas-lights{height:14px;background:
+      radial-gradient(circle at 6px 6px,#FFD37E 0 2.6px,transparent 3.1px) 0 0/22px 14px repeat-x,
+      radial-gradient(circle at 6px 6px,#FF7A7A 0 2.6px,transparent 3.1px) 11px 0/22px 14px repeat-x,
+      radial-gradient(circle at 6px 6px,#8FE3AE 0 2.6px,transparent 3.1px) 5px 0/22px 14px repeat-x,
+      var(--xmas-pine)}
+
+  /* festive challenge banner */
+  .chal-banner{background:linear-gradient(90deg,var(--xmas-pine),#14563A 45%,var(--xmas-pine))!important}
+  .chal-btn{background:var(--xmas-red)!important;box-shadow:0 4px 14px rgba(197,40,61,.28)}
+
+  /* hero becomes a pine band */
+  .hero{
+    background:
+      radial-gradient(720px 320px at 50% -12%,rgba(245,166,35,.20),transparent 62%),
+      radial-gradient(520px 300px at 6% 14%,rgba(197,40,61,.20),transparent 62%),
+      linear-gradient(170deg,var(--xmas-pine) 0%,var(--xmas-pine-d) 100%);
+    color:#fff;border-radius:0 0 26px 26px;overflow:hidden;padding-bottom:56px}
+  .hero .wrap{position:relative;z-index:2}
+  .hero .brand{color:#FFD37E}
+  .hero h1{background:linear-gradient(105deg,#FFFFFF 18%,#FFD37E 54%,#FFF3D6 84%);
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .hero .sub{color:rgba(255,255,255,.78)}
+  .hero .hero-lang{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.26)}
+  .hero .hero-lang button{color:rgba(255,255,255,.82)}
+  .hero .hero-lang button.active{background:var(--xmas-gold);color:#3A2408}
+
+  .xmas-trees{position:absolute;inset:0;z-index:1;pointer-events:none}
+  .xmas-tree{position:absolute;bottom:6px;width:104px;height:auto;filter:drop-shadow(0 12px 22px rgba(0,0,0,.35))}
+  .xmas-tree.tl{left:-12px}
+  .xmas-tree.tr{right:-12px;transform:scaleX(-1)}
+  .xmas-star{filter:drop-shadow(0 0 6px rgba(246,196,83,.9))}
+
+  .xmas-snow{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+  .xmas-snow span{position:absolute;top:-24px;color:#fff;opacity:.9;animation:xmasFall linear infinite;
+    text-shadow:0 0 8px rgba(255,255,255,.6)}
+  @keyframes xmasFall{
+    0%{transform:translate3d(0,-12px,0) rotate(0deg);opacity:0}
+    8%{opacity:1}
+    100%{transform:translate3d(var(--dx,18px),440px,0) rotate(210deg);opacity:.12}
+  }
+
+  .xmas-foot{text-align:center;color:var(--xmas-red);font-weight:700;font-size:.9rem;margin-bottom:6px}
+
+  @media(max-width:1119px){.xmas-tree{display:none}}
+  @media(max-width:760px){
+    .hero{padding-bottom:104px}
+    .xmas-tree{display:block;width:66px;bottom:4px}
+    .xmas-tree.tl{left:-8px}
+    .xmas-tree.tr{right:-8px}
+  }
+  @media(prefers-reduced-motion:reduce){.xmas-snow{display:none}}
 </style>
 </head>
 <body data-lang="es">
 
+<div class="xmas-lights" aria-hidden="true"></div>
 <div class="chal-banner">
   <div class="chal-scroll">
     <div class="chal-track">
-      <span class="t-es">¡Nuestro reto de noviembre Wonder Earners ya está abierto! Gana recompensas en efectivo + comisión extra de hasta 45%. ¡Más videos, más dinero!</span><span class="t-en" hidden>Our November Wonder Earners challenge is LIVE! Earn cash rewards + bonus commission up to 45%. More videos, more money!</span>
-      <span class="t-es">¡Nuestro reto de noviembre Wonder Earners ya está abierto! Gana recompensas en efectivo + comisión extra de hasta 45%. ¡Más videos, más dinero!</span><span class="t-en" hidden>Our November Wonder Earners challenge is LIVE! Earn cash rewards + bonus commission up to 45%. More videos, more money!</span>
+      <span class="t-es">¡Nuestro reto navideño Wonder Earners de diciembre ya está abierto! Gana recompensas en efectivo + comisión extra de hasta 45%. ¡Más videos, más dinero!</span><span class="t-en" hidden>Our December Wonder Earners Holiday challenge is LIVE! Earn cash rewards + bonus commission up to 45%. More videos, more money!</span>
+      <span class="t-es">¡Nuestro reto navideño Wonder Earners de diciembre ya está abierto! Gana recompensas en efectivo + comisión extra de hasta 45%. ¡Más videos, más dinero!</span><span class="t-en" hidden>Our December Wonder Earners Holiday challenge is LIVE! Earn cash rewards + bonus commission up to 45%. More videos, more money!</span>
     </div>
   </div>
   <a class="chal-btn" href="https://wonderblueken-afk.github.io/wonder-earners-challenge/" target="_blank" rel="noopener">
@@ -136,6 +192,44 @@ footer{padding:48px 0 60px;text-align:center;color:var(--ink3);font-size:.85rem}
 </div>
 
 <header class="hero">
+  <div class="xmas-trees" aria-hidden="true">
+    <svg class="xmas-tree tl" viewBox="0 0 140 216">
+      <ellipse cx="70" cy="205" rx="56" ry="8" fill="#fff" opacity=".14"/>
+      <rect x="62" y="178" width="16" height="28" rx="4" fill="#7A4A2A"/>
+      <path d="M70 18 L104 80 H36 Z" fill="#35A96F"/>
+      <path d="M70 56 L116 130 H24 Z" fill="#2C9B63"/>
+      <path d="M70 98 L130 186 H10 Z" fill="#228A57"/>
+      <path d="M37 79 q8.5 -6 17 0 t17 0 t17 0" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9"/>
+      <path d="M25 129 q11.5 -7 23 0 t23 0 t23 0 t23 0" stroke="#fff" stroke-width="5.5" fill="none" stroke-linecap="round" opacity=".9"/>
+      <path d="M11 185 q12 -7 24 0 t24 0 t24 0 t24 0 t24 0" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".9"/>
+      <circle cx="52" cy="112" r="4" fill="#C5283D"/>
+      <circle cx="88" cy="119" r="3.4" fill="#F5A623"/>
+      <circle cx="44" cy="160" r="4.4" fill="#F5A623"/>
+      <circle cx="96" cy="170" r="4" fill="#C5283D"/>
+      <circle cx="60" cy="96" r="2.2" fill="#FFE2AE" opacity=".9"/>
+      <circle cx="30" cy="150" r="2" fill="#FFE2AE" opacity=".8"/>
+      <path class="xmas-star" d="M70 2 l4.6 11.4 12.2 .9 -9.3 8 2.9 12 -10.4 -6.4 -10.4 6.4 2.9 -12 -9.3 -8 12.2 -.9z" fill="#F6C453"/>
+    </svg>
+    <svg class="xmas-tree tr" viewBox="0 0 140 216">
+      <ellipse cx="70" cy="205" rx="54" ry="8" fill="#fff" opacity=".12"/>
+      <rect x="62" y="178" width="16" height="28" rx="4" fill="#7A4A2A"/>
+      <path d="M70 24 L102 84 H38 Z" fill="#31A26B"/>
+      <path d="M70 60 L114 132 H26 Z" fill="#2A9660"/>
+      <path d="M70 100 L128 186 H12 Z" fill="#218856"/>
+      <path d="M39 83 q8 -6 16 0 t16 0 t16 0" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".88"/>
+      <path d="M27 131 q11 -7 22 0 t22 0 t22 0 t22 0" stroke="#fff" stroke-width="5.5" fill="none" stroke-linecap="round" opacity=".88"/>
+      <path d="M13 185 q12 -7 24 0 t24 0 t24 0 t24 0 t24 0" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".88"/>
+      <circle cx="58" cy="116" r="4" fill="#F5A623"/>
+      <circle cx="90" cy="122" r="3.4" fill="#C5283D"/>
+      <circle cx="48" cy="162" r="4.2" fill="#C5283D"/>
+      <circle cx="94" cy="168" r="4" fill="#F5A623"/>
+      <circle cx="56" cy="100" r="2" fill="#FFE2AE" opacity=".85"/>
+      <circle cx="108" cy="160" r="2" fill="#FFE2AE" opacity=".8"/>
+      <path class="xmas-star" d="M70 8 l4.4 10.9 11.7 .9 -8.9 7.7 2.8 11.5 -10 -6.1 -10 6.1 2.8 -11.5 -8.9 -7.7 11.7 -.9z" fill="#F6C453"/>
+    </svg>
+  </div>
+  <div class="xmas-snow" id="xmasSnow" aria-hidden="true"></div>
+
   <div class="hero-lang" role="group" aria-label="Language">
     <button type="button" data-lang-btn="es" class="active">ES</button>
     <button type="button" data-lang-btn="en">EN</button>
@@ -347,7 +441,8 @@ footer{padding:48px 0 60px;text-align:center;color:var(--ink3);font-size:.85rem}
 
 </main>
 <footer>
-  <span class="t-es">WonderBiotics Daily Fiber Mix · Brief de creadores de TikTok · referencia interna para creadores</span><span class="t-en" hidden>WonderBiotics Daily Fiber Mix · TikTok Creator Brief · internal reference for creators</span>
+  <p class="xmas-foot"><span class="t-es">🎄 Felices fiestas del equipo de creadores de WonderBiotics</span><span class="t-en" hidden>🎄 Happy Holidays from the WonderBiotics Creator Team</span></p>
+    <span class="t-es">WonderBiotics Daily Fiber Mix · Brief de creadores de TikTok · referencia interna para creadores</span><span class="t-en" hidden>WonderBiotics Daily Fiber Mix · TikTok Creator Brief · internal reference for creators</span>
 </footer>
 <script>
 document.querySelectorAll('video[data-fallback]').forEach(function(v){
@@ -367,6 +462,27 @@ document.querySelectorAll('video[data-fallback]').forEach(function(v){
   var saved='es';
   try{ saved=localStorage.getItem('fiber-lang')||'es'; }catch(e){}
   setLang(saved==='en'?'en':'es');
+})();
+</script>
+<script>
+/* ===== XMAS LAYER: banner snow ===== */
+(function(){
+  var layer = document.getElementById('xmasSnow');
+  if(!layer) return;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var glyphs = ['\u2744','\u2745','\u2746','\u2726'];
+  var n = window.innerWidth < 760 ? 24 : 40;
+  for(var i = 0; i < n; i++){
+    var f = document.createElement('span');
+    f.textContent = glyphs[i % glyphs.length];
+    f.style.left = (Math.random() * 102 - 1) + '%';
+    f.style.fontSize = (8 + Math.random() * 13).toFixed(1) + 'px';
+    f.style.opacity = (0.5 + Math.random() * 0.45).toFixed(2);
+    f.style.setProperty('--dx', (Math.random() * 56 - 28).toFixed(0) + 'px');
+    f.style.animationDuration = (7 + Math.random() * 8).toFixed(1) + 's';
+    f.style.animationDelay = (-Math.random() * 11).toFixed(1) + 's';
+    layer.appendChild(f);
+  }
 })();
 </script>
 </body>
