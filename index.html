@@ -210,7 +210,22 @@
   .acc .acc-body .vcard .vhead .no,
   .acc .acc-body .vcard .vhead h3{display:none}
   .vbody figure img{height:auto}
-  @media(max-width:520px){.vbody figure img{max-width:100%}}
+  /* product comparison: hook left / body middle / framing image right */
+  .vcard.cmpcard{position:relative;left:50%;transform:translateX(-50%);width:min(1180px,calc(100vw - 40px))}
+  .cmpgrid{grid-column:1/-1;display:grid;grid-template-columns:300px minmax(0,1fr);gap:18px;align-items:start}
+  .cmp-side{background:#F6F9F7;border:1px solid #E3E7E3;border-radius:12px;padding:12px 14px}
+  .cmp-main{min-width:0}
+  .cmp-opt{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:16px;align-items:start;
+           border:1px solid #E3E7E3;border-radius:12px;padding:12px 14px;margin:0 0 12px;background:#FBFCFB}
+  .cmp-opt ul{margin:4px 0 0}
+  .cmp-fig{margin:0}
+  .cmp-fig img{width:100%;height:auto;border-radius:10px;border:1px solid #E3E7E3;display:block}
+  .cmp-fig figcaption{font-size:.74rem;color:var(--muted);margin-top:6px;line-height:1.45}
+  @media(max-width:980px){
+    .vcard.cmpcard{width:calc(100vw - 32px)}
+    .cmpgrid{grid-template-columns:1fr}
+    .cmp-opt{grid-template-columns:1fr}
+  }
 
   .vbody{background:var(--bg,#f6f7f8);border-radius:12px;padding:12px 14px;margin-top:2px}
   .vbody li{font-size:.86rem;margin-bottom:8px}
@@ -535,7 +550,7 @@
 <section id="content">
   <div class="sec-tag"><span class="t-es">Contenido</span><span class="t-en" hidden>Content</span></div>
   <h2><span class="t-es">Crea los videos sugeridos</span><span class="t-en" hidden>Please create the suggested videos</span></h2>
-  <p style="margin-bottom:14px;font-size:.95rem"><span class="t-es">A · Puntos de dolor — mujer latina · B · Puntos de dolor — experto/a en salud · Comparación de producto (Metamucil / chía / laxantes) · Revelado silencioso de cuerpo antes/después · Educación sobre la fibra. Al final dejamos tres formatos opcionales en acordeón (reseña en el coche, festín navideño y revelado antes/después): ábrelos si te encajan, y si quieres otro formato propón tu idea a nuestro equipo antes de grabar.</span><span class="t-en" hidden>A · Pain Points — Latina woman · B · Pain Points — Health/medical expert · Product Comparison (Metamucil / chia / laxatives) · Silent Before-and-After Body Reveal · Fiber Education. Three optional formats sit in a collapsible accordion at the end (In-Car Review, Holiday Feast, Before-and-After Result Reveal) — open them if they fit you, and for any other format pitch your idea to our team before filming.</span></p>
+  <p style="margin-bottom:14px;font-size:.95rem"><span class="t-es">A · Puntos de dolor — mujer latina · B · Puntos de dolor — experto/a en salud · Comparación de producto (Metamucil / chía / laxantes) · Revelado silencioso de cuerpo antes/después · Educación sobre la fibra · Skit del baño. Al final dejamos tres formatos opcionales en acordeón (reseña en el coche, festín navideño y revelado antes/después): ábrelos si te encajan, y si quieres otro formato propón tu idea a nuestro equipo antes de grabar.</span><span class="t-en" hidden>A · Pain Points — Latina woman · B · Pain Points — Health/medical expert · Product Comparison (Metamucil / chia / laxatives) · Silent Before-and-After Body Reveal · Fiber Education · Bathroom Skit. Three optional formats sit in a collapsible accordion at the end (In-Car Review, Holiday Feast, Before-and-After Result Reveal) — open them if they fit you, and for any other format pitch your idea to our team before filming.</span></p>
 
   <div class="vgrid">
 
@@ -578,16 +593,7 @@
         <div class="quote"><span class="t-es"><strong>Ángulo experiencia:</strong> "Ya no me levanto hinchada ni con esa barriga pesada. Si te pasa lo mismo, toca el enlace y prueba Daily Fiber Mix."</span><span class="t-en" hidden><strong>Experience angle:</strong> "I don't wake up bloated or with that heavy belly anymore. If that's you too, tap the link and try Daily Fiber Mix."</span></div>
       </div>
 
-      <div class="vrefs">
-        <div class="ref-item">
-          <video controls preload="metadata" playsinline src="videos/ref/7675486070707948831.mp4"></video>
-          <figcaption><span class="t-es">@amber.lynn.28 — puntos de dolor, tono cercano</span><span class="t-en" hidden>@amber.lynn.28 — pain points, warm first-person tone</span></figcaption>
-          <div class="actions">
-            <a class="btn-mp4" href="videos/ref/7675486070707948831.mp4" download="reference-amberlynn-painpoints.mp4" aria-label="Download reference"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></a>
-            <a class="btn-tk" href="https://www.tiktok.com/@amber.lynn.28/video/7675486070707948831" target="_blank" rel="noopener" aria-label="Open @amber.lynn.28 on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg></a>
-          </div>
-        </div>
-      </div>
+      <p style="grid-column:1/-1;font-size:.8rem;color:var(--muted);line-height:1.5;margin:6px 0 0"><span class="t-es">Referencias: este perfil no lleva video propio — usa el tono y el ritmo de las referencias del Video 2 (B · experto/a en salud), grabando en primera persona.</span><span class="t-en" hidden>References: this version has no dedicated clip — borrow the tone and pacing from the Video 2 references (B · health expert) and keep it in first person.</span></p>
     </div>
 
     <!-- ===== VIDEO 2 · PAIN POINTS B (health/medical expert) ===== -->
@@ -639,83 +645,99 @@
           </div>
         </div>
         <div class="ref-item">
-          <video controls preload="metadata" playsinline src="videos/ref/7711184291287305486.mp4"></video>
-          <figcaption><span class="t-es">@alexycristips — bata médica + explicación</span><span class="t-en" hidden>@alexycristips — scrub look + explainer</span></figcaption>
+          <video controls preload="metadata" playsinline src="videos/ref/7714468563284708621.mp4"></video>
+          <figcaption><span class="t-es">@byaliciawellness — "¿Tomas fibra?" + bata y explicación</span><span class="t-en" hidden>@byaliciawellness — "Are you taking fiber?" + scrub look explainer</span></figcaption>
           <div class="actions">
-            <a class="btn-mp4" href="videos/ref/7711184291287305486.mp4" download="reference-alexycristips-02.mp4" aria-label="Download reference"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></a>
-            <a class="btn-tk" href="https://www.tiktok.com/@alexycristips/video/7711184291287305486" target="_blank" rel="noopener" aria-label="Open @alexycristips on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg></a>
+            <a class="btn-mp4" href="videos/ref/7714468563284708621.mp4" download="reference-byaliciawellness-fiber.mp4" aria-label="Download reference"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></a>
+            <a class="btn-tk" href="https://www.tiktok.com/@byaliciawellness/video/7714468563284708621" target="_blank" rel="noopener" aria-label="Open @byaliciawellness on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg></a>
+          </div>
+        </div>
+        <div class="ref-item">
+          <video controls preload="metadata" playsinline src="videos/ref/7675486070707948831.mp4"></video>
+          <figcaption><span class="t-es">@amber.lynn.28 — enfermera, puntos de dolor en primera persona</span><span class="t-en" hidden>@amber.lynn.28 — nurse, first-person pain points</span></figcaption>
+          <div class="actions">
+            <a class="btn-mp4" href="videos/ref/7675486070707948831.mp4" download="reference-amberlynn-painpoints.mp4" aria-label="Download reference"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></a>
+            <a class="btn-tk" href="https://www.tiktok.com/@amber.lynn.28/video/7675486070707948831" target="_blank" rel="noopener" aria-label="Open @amber.lynn.28 on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg></a>
           </div>
         </div>
       </div>
     </div>
 
     <!-- ===== VIDEO 3 · PRODUCT COMPARISON (3 competitors) ===== -->
-<div class="vcard vwide">
+<div class="vcard vwide cmpcard">
       <div class="vhead">
         <span class="no">RECOMMENDED VIDEO 3</span>
         <h3><span class="t-es">Comparación de producto — 3 rivales</span><span class="t-en" hidden>Product Comparison — 3 Competitors</span></h3>
-        <p class="role" style="width:100%"><span class="t-es">Para creadoras que ya han hecho contenido de comparación. Elige UN rival de los tres de abajo — Metamucil, semillas de chía o laxantes — y compáralo de verdad, con los dos productos en el mismo plano. Cada bloque trae su propio ángulo y su esquema de encuadre.</span><span class="t-en" hidden>For creators who have made comparison content before. Pick ONE competitor from the three below — Metamucil, chia seeds or laxatives — and compare for real, both products in the same shot. Each block has its own angle and framing reference.</span></p>
+        <p class="role" style="width:100%"><span class="t-es">Para creadoras que ya han hecho contenido de comparación. Elige UN rival de los tres — Metamucil, semillas de chía o laxantes — y compáralo de verdad, con los dos productos en el mismo plano. Cada bloque trae su ángulo y su esquema de encuadre.</span><span class="t-en" hidden>For creators who have made comparison content before. Pick ONE competitor from the three — Metamucil, chia seeds or laxatives — and compare for real, both products in the same shot. Each block has its own angle and framing reference.</span></p>
       </div>
 
       <p style="grid-column:1/-1;background:#FFF6D6;border:1.5px solid #F5C518;border-radius:10px;padding:10px 12px;margin:2px 0 10px;font-size:.9rem;line-height:1.45"><span class="t-es">⭐ <strong>Los dos productos tienen que verse en el mismo plano</strong> y la prueba tiene que ser real: misma agua, misma cantidad, mismo tiempo. Si comparas con dos personas, las dos deben estar en pantalla al mismo tiempo — no vale juntar dos clips grabados por separado.</span><span class="t-en" hidden>⭐ <strong>Both products must be visible in the same shot</strong> and the test must be real: same water, same amount, same time. If you compare with two people, both must be on screen at the same time — don't stitch two separately filmed clips.</span></p>
 
-      <div class="vhook">
-        <div class="vsub"><span class="t-es">1 · Hook a usar — Comparación directa</span><span class="t-en" hidden>1 · Hook to Use — Head-to-Head Comparison</span></div>
-        <p style="font-size:.86rem"><span class="t-es">Abre con los dos productos en el mismo plano y una promesa clara de comparación (elige uno para usar):</span><span class="t-en" hidden>Open with both products in the same frame and a clear comparison promise (pick one to use):</span></p>
-        <div class="quote"><span class="t-es">"Metamucil vs. esta fibra: mismo vaso de agua, misma cantidad, 30 segundos. Mira cuál se disuelve."</span><span class="t-en" hidden>"Metamucil vs. this fiber: same glass of water, same amount, 30 seconds. Watch which one dissolves."</span></div>
-        <div class="quote"><span class="t-es">"Semillas de chía vs. fibra en polvo: una necesita 15 minutos, la otra no necesita nada."</span><span class="t-en" hidden>"Chia seeds vs. fiber powder: one needs 15 minutes, the other needs nothing."</span></div>
-        <div class="quote"><span class="t-es">"Esto no es un laxante. Y por eso lo tomo todos los días."</span><span class="t-en" hidden>"This is not a laxative. That's exactly why I take it every day."</span></div>
-        <details class="fold">
-          <summary><span class="t-es">Más hooks de comparación</span><span class="t-en" hidden>More comparison hooks</span> <span class="chev">›</span></summary>
-          <div class="quote"><span class="t-es">"Llevo años tomando fibra de farmacia… y nadie me contó esto."</span><span class="t-en" hidden>"I've taken drugstore fiber for years… and nobody told me this."</span></div>
-          <div class="quote"><span class="t-es">"Una sola fibra vs. cinco fibras: ahí está toda la diferencia."</span><span class="t-en" hidden>"One fiber vs. five fibers: that's the whole difference."</span></div>
-          <div class="quote"><span class="t-es">"Probé los tres: polvo de psyllium, chía y esto. Solo uno se quedó en mi cocina."</span><span class="t-en" hidden>"I tried all three: psyllium powder, chia, and this. Only one stayed in my kitchen."</span></div>
-        </details>
-      </div>
+      <div class="cmpgrid">
+        <aside class="cmp-side">
+          <div class="vsub" style="margin-top:0"><span class="t-es">1 · Hook a usar — Comparación directa</span><span class="t-en" hidden>1 · Hook to Use — Head-to-Head Comparison</span></div>
+          <p style="font-size:.84rem;margin:4px 0 8px"><span class="t-es">Abre con los dos productos en el mismo plano y una promesa clara de comparación (elige uno):</span><span class="t-en" hidden>Open with both products in the same frame and a clear comparison promise (pick one):</span></p>
+          <div class="quote"><span class="t-es">"Metamucil vs. esta fibra: mismo vaso de agua, misma cantidad, 30 segundos. Mira cuál se disuelve."</span><span class="t-en" hidden>"Metamucil vs. this fiber: same glass of water, same amount, 30 seconds. Watch which one dissolves."</span></div>
+          <div class="quote"><span class="t-es">"Semillas de chía vs. fibra en polvo: una necesita 15 minutos, la otra no necesita nada."</span><span class="t-en" hidden>"Chia seeds vs. fiber powder: one needs 15 minutes, the other needs nothing."</span></div>
+          <div class="quote"><span class="t-es">"Esto no es un laxante. Y por eso lo tomo todos los días."</span><span class="t-en" hidden>"This is not a laxative. That's exactly why I take it every day."</span></div>
+          <details class="fold">
+            <summary><span class="t-es">Más hooks de comparación</span><span class="t-en" hidden>More comparison hooks</span> <span class="chev">›</span></summary>
+            <div class="quote"><span class="t-es">"Llevo años tomando fibra de farmacia… y nadie me contó esto."</span><span class="t-en" hidden>"I've taken drugstore fiber for years… and nobody told me this."</span></div>
+            <div class="quote"><span class="t-es">"Una sola fibra vs. cinco fibras: ahí está toda la diferencia."</span><span class="t-en" hidden>"One fiber vs. five fibers: that's the whole difference."</span></div>
+            <div class="quote"><span class="t-es">"Probé los tres: polvo de psyllium, chía y esto. Solo uno se quedó en mi cocina."</span><span class="t-en" hidden>"I tried all three: psyllium powder, chia, and this. Only one stayed in my kitchen."</span></div>
+          </details>
+        </aside>
 
-      <div class="vbody">
-        <div class="vsub"><span class="t-es">2 · Cuerpo — elige UN rival y cubre estos puntos</span><span class="t-en" hidden>2 · Body — Pick One Competitor and Cover These Points</span></div>
+        <div class="cmp-main">
+          <div class="vsub" style="margin-top:0"><span class="t-es">2 · Cuerpo — elige UN rival y cubre estos puntos</span><span class="t-en" hidden>2 · Body — Pick One Competitor and Cover These Points</span></div>
 
-        <div style="background:#EAF5F0;border:1.5px solid #2F9D6B;border-radius:10px;padding:10px 12px;margin:2px 0 10px;font-size:.84rem;line-height:1.5">
-          <span class="t-es"><strong>OBLIGATORIO</strong> — Comparación honesta y verificable: nada de decir que el otro producto "es malo", solo muestra la diferencia real de formato, textura y fórmula.</span><span class="t-en" hidden><strong>MUST</strong> — Honest, verifiable comparison: never call the other product "bad", just show the real difference in format, texture and formula.</span>
-        </div>
+          <div style="background:#EAF5F0;border:1.5px solid #2F9D6B;border-radius:10px;padding:10px 12px;margin:6px 0 12px;font-size:.84rem;line-height:1.5">
+            <span class="t-es"><strong>OBLIGATORIO</strong> — Comparación honesta y verificable: nada de decir que el otro producto "es malo", solo muestra la diferencia real de formato, textura y fórmula.</span><span class="t-en" hidden><strong>MUST</strong> — Honest, verifiable comparison: never call the other product "bad", just show the real difference in format, texture and formula.</span>
+          </div>
 
-        <div style="border:1px solid #E3E7E3;border-radius:12px;padding:12px 14px;margin:0 0 12px;background:#FBFCFB">
-          <div class="vsub" style="margin-top:0"><span class="t-es">Opción 1 · vs. Metamucil</span><span class="t-en" hidden>Option 1 · vs. Metamucil</span></div>
-          <ul>
-            <li><span class="t-es"><strong>Se disuelve fácil:</strong> Metamucil se convierte en gel si lo dejas reposar. Daily Fiber Mix se disuelve fácil en agua, café y casi cualquier bebida.</span><span class="t-en" hidden><strong>Dissolves easily:</strong> Metamucil turns into a gel if you let it sit. Daily Fiber Mix dissolves easily in water, coffee and just about any other drink.</span></li>
-            <li><span class="t-es"><strong>Textura:</strong> Metamucil tiene un sabor a tiza. Daily Fiber Mix no tiene sabor ni grumos, así que nunca cambia la textura de tu comida.</span><span class="t-en" hidden><strong>Texture:</strong> Metamucil has a chalky taste. Daily Fiber Mix is tasteless with no clumps, so it never changes the texture of your food.</span></li>
-            <li><span class="t-es"><strong>Todo en uno:</strong> Metamucil es solo cáscara de psyllium, una sola fibra. Daily Fiber Mix tiene cinco fuentes de fibra más superfoods — fibermaxxing — y cada fibra ataca un problema intestinal distinto.</span><span class="t-en" hidden><strong>All in one:</strong> Metamucil is just psyllium husk, a single fiber. Daily Fiber Mix has five fiber sources plus superfoods — fibermaxxing — with each fiber targeting a different gut issue.</span></li>
-          </ul>
-          <figure style="margin:10px 0 0">
-            <img src="assets/cmp-metamucil.jpg" alt="Framing reference: Daily Fiber Mix on the left, orange fiber powder tub on the right, both on the same table" loading="lazy" style="width:100%;max-width:640px;border-radius:12px;border:1px solid #E3E7E3;display:block">
-            <figcaption style="font-size:.76rem;color:var(--muted);margin-top:6px;line-height:1.5;max-width:640px"><span class="t-es"><strong>Encuadre:</strong> una mesa, un solo plano — Daily Fiber Mix a la izquierda y Metamucil a la derecha. La imagen es solo referencia de composición (envases sin marca); en tu video pon los productos reales en esas posiciones y haz la prueba con agua delante de cámara.</span><span class="t-en" hidden><strong>Framing:</strong> one table, one single shot — Daily Fiber Mix on the left, Metamucil on the right. This image is a composition reference only (unbranded packaging); in your video put the real products in those positions and run the water test on camera.</span></figcaption>
-          </figure>
-        </div>
+          <div class="cmp-opt">
+            <div class="cmp-copy">
+              <div class="vsub" style="margin-top:0"><span class="t-es">Opción 1 · vs. Metamucil</span><span class="t-en" hidden>Option 1 · vs. Metamucil</span></div>
+              <ul>
+                <li><span class="t-es"><strong>Se disuelve fácil:</strong> Metamucil se convierte en gel si lo dejas reposar. Daily Fiber Mix se disuelve fácil en agua, café y casi cualquier bebida.</span><span class="t-en" hidden><strong>Dissolves easily:</strong> Metamucil turns into a gel if you let it sit. Daily Fiber Mix dissolves easily in water, coffee and just about any other drink.</span></li>
+                <li><span class="t-es"><strong>Textura:</strong> Metamucil tiene un sabor a tiza. Daily Fiber Mix no tiene sabor ni grumos, así que nunca cambia la textura de tu comida.</span><span class="t-en" hidden><strong>Texture:</strong> Metamucil has a chalky taste. Daily Fiber Mix is tasteless with no clumps, so it never changes the texture of your food.</span></li>
+                <li><span class="t-es"><strong>Todo en uno:</strong> Metamucil es solo cáscara de psyllium, una sola fibra. Daily Fiber Mix tiene cinco fuentes de fibra más superfoods — fibermaxxing — y cada fibra ataca un problema intestinal distinto.</span><span class="t-en" hidden><strong>All in one:</strong> Metamucil is just psyllium husk, a single fiber. Daily Fiber Mix has five fiber sources plus superfoods — fibermaxxing — with each fiber targeting a different gut issue.</span></li>
+              </ul>
+            </div>
+            <figure class="cmp-fig">
+              <img src="assets/cmp-metamucil.jpg" alt="Framing reference: Daily Fiber Mix on the left, orange fiber powder tub on the right, both on the same table" loading="lazy">
+              <figcaption><span class="t-es"><strong>Encuadre:</strong> una mesa, un solo plano — Daily Fiber Mix a la izquierda y Metamucil a la derecha. Imagen solo de referencia de composición (envases sin marca); en tu video pon los productos reales en esas posiciones.</span><span class="t-en" hidden><strong>Framing:</strong> one table, one single shot — Daily Fiber Mix on the left, Metamucil on the right. Composition reference only (unbranded packaging); in your video put the real products in those positions.</span></figcaption>
+            </figure>
+          </div>
 
-        <div style="border:1px solid #E3E7E3;border-radius:12px;padding:12px 14px;margin:0 0 12px;background:#FBFCFB">
-          <div class="vsub" style="margin-top:0"><span class="t-es">Opción 2 · vs. semillas de chía</span><span class="t-en" hidden>Option 2 · vs. Chia Seeds</span></div>
-          <ul>
-            <li><span class="t-es"><strong>Se disuelve fácil:</strong> la chía no se disuelve sola, hay que remojarla 10–15 minutos antes; y comida seca se expande con el agua, con riesgo de atragantamiento y obstrucción esofágica. Daily Fiber Mix se disuelve al instante.</span><span class="t-en" hidden><strong>Dissolves easily:</strong> chia seeds don't dissolve on their own — they need to soak for 10–15 minutes first, and eaten dry they expand with water, which creates a choking and esophageal-blockage risk. Daily Fiber Mix dissolves instantly.</span></li>
-            <li><span class="t-es"><strong>Textura:</strong> la chía remojada es babosa y tiene una textura granulosa y con semillas. Daily Fiber Mix es polvo fino: sin sabor, sin grumos, no cambia la textura de tu comida.</span><span class="t-en" hidden><strong>Texture:</strong> soaked chia seeds are slimy and have a distinct seedy, gritty texture. Daily Fiber Mix is a fine powder: tasteless, no grit, doesn't change the texture of your food.</span></li>
-            <li><span class="t-es"><strong>Todo en uno:</strong> la chía tiene una sola estructura de fibra y tienes que combinarla tú con otros nutrientes. Daily Fiber Mix tiene cinco fuentes de fibra más superfoods.</span><span class="t-en" hidden><strong>All in one:</strong> chia has a single fiber structure and you have to pair it with other nutrients yourself. Daily Fiber Mix has five fiber sources plus superfoods.</span></li>
-          </ul>
-          <figure style="margin:10px 0 0">
-            <img src="assets/cmp-chia.jpg" alt="Framing reference: Daily Fiber Mix on the left, a bowl of chia seeds and chia pudding on the right" loading="lazy" style="width:100%;max-width:640px;border-radius:12px;border:1px solid #E3E7E3;display:block">
-            <figcaption style="font-size:.76rem;color:var(--muted);margin-top:6px;line-height:1.5;max-width:640px"><span class="t-es"><strong>Encuadre:</strong> Daily Fiber Mix a la izquierda, chía (semillas y pudding) a la derecha, misma mesa y mismo plano. Muestra el remojo real: la chía esperando 15 minutos junto a tu stick ya disuelto.</span><span class="t-en" hidden><strong>Framing:</strong> Daily Fiber Mix on the left, chia (seeds and pudding) on the right, same table and same shot. Show the real soak: chia sitting for 15 minutes next to your already-dissolved stick.</span></figcaption>
-          </figure>
-        </div>
+          <div class="cmp-opt">
+            <div class="cmp-copy">
+              <div class="vsub" style="margin-top:0"><span class="t-es">Opción 2 · vs. semillas de chía</span><span class="t-en" hidden>Option 2 · vs. Chia Seeds</span></div>
+              <ul>
+                <li><span class="t-es"><strong>Se disuelve fácil:</strong> la chía no se disuelve sola, hay que remojarla 10–15 minutos antes; y comida seca se expande con el agua, con riesgo de atragantamiento y obstrucción esofágica. Daily Fiber Mix se disuelve al instante.</span><span class="t-en" hidden><strong>Dissolves easily:</strong> chia seeds don't dissolve on their own — they need to soak for 10–15 minutes first, and eaten dry they expand with water, which creates a choking and esophageal-blockage risk. Daily Fiber Mix dissolves instantly.</span></li>
+                <li><span class="t-es"><strong>Textura:</strong> la chía remojada es babosa y tiene una textura granulosa y con semillas. Daily Fiber Mix es polvo fino: sin sabor, sin grumos, no cambia la textura de tu comida.</span><span class="t-en" hidden><strong>Texture:</strong> soaked chia seeds are slimy and have a distinct seedy, gritty texture. Daily Fiber Mix is a fine powder: tasteless, no grit, doesn't change the texture of your food.</span></li>
+                <li><span class="t-es"><strong>Todo en uno:</strong> la chía tiene una sola estructura de fibra y tienes que combinarla tú con otros nutrientes. Daily Fiber Mix tiene cinco fuentes de fibra más superfoods.</span><span class="t-en" hidden><strong>All in one:</strong> chia has a single fiber structure and you have to pair it with other nutrients yourself. Daily Fiber Mix has five fiber sources plus superfoods.</span></li>
+              </ul>
+            </div>
+            <figure class="cmp-fig">
+              <img src="assets/cmp-chia.jpg" alt="Framing reference: Daily Fiber Mix on the left, a bowl of chia seeds and chia pudding on the right" loading="lazy">
+              <figcaption><span class="t-es"><strong>Encuadre:</strong> Daily Fiber Mix a la izquierda, chía (semillas y pudding) a la derecha, misma mesa y mismo plano. Muestra el remojo real: la chía esperando 15 minutos junto a tu stick ya disuelto.</span><span class="t-en" hidden><strong>Framing:</strong> Daily Fiber Mix on the left, chia (seeds and pudding) on the right, same table and same shot. Show the real soak: chia sitting for 15 minutes next to your already-dissolved stick.</span></figcaption>
+            </figure>
+          </div>
 
-        <div style="border:1px solid #E3E7E3;border-radius:12px;padding:12px 14px;margin:0;background:#FBFCFB">
-          <div class="vsub" style="margin-top:0"><span class="t-es">Opción 3 · vs. laxantes</span><span class="t-en" hidden>Option 3 · vs. Laxatives</span></div>
-          <ul>
-            <li><span class="t-es"><strong>Una experiencia más suave:</strong> los laxantes estimulantes son casi siempre una solución a corto plazo y pegan fuerte. Daily Fiber Mix se apoya en cinco fibras para apoyar la motilidad natural, y el sabor y la experiencia general son más suaves, así que se puede mantener.</span><span class="t-en" hidden><strong>A gentler experience:</strong> stimulant laxatives are mostly a short-term fix and hit hard. Daily Fiber Mix relies on five fibers to support natural motility, and the taste and overall experience are gentler, which makes it sustainable.</span></li>
-            <li><span class="t-es"><strong>Uso diario:</strong> los laxantes no están pensados para autoadministrarse a largo plazo. Daily Fiber Mix es un suplemento de fibra diario que puedes meter en tu rutina de alimentación para mantener la regularidad a través de la dieta.</span><span class="t-en" hidden><strong>Everyday positioning:</strong> laxatives aren't meant for long-term self-use. Daily Fiber Mix is a daily fiber supplement you can build into a long-term eating routine to help maintain regularity through diet.</span></li>
-          </ul>
-          <figure style="margin:10px 0 0">
-            <img src="assets/cmp-laxative.jpg" alt="Framing reference: Daily Fiber Mix on the left, a plain pill bottle and blister pack on the right" loading="lazy" style="width:100%;max-width:640px;border-radius:12px;border:1px solid #E3E7E3;display:block">
-            <figcaption style="font-size:.76rem;color:var(--muted);margin-top:6px;line-height:1.5;max-width:640px"><span class="t-es"><strong>Encuadre:</strong> Daily Fiber Mix a la izquierda, el laxante a la derecha, misma mesa y mismo plano. Nada de decir que el laxante es malo: solo muestra la diferencia de uso (diario vs. puntual).</span><span class="t-en" hidden><strong>Framing:</strong> Daily Fiber Mix on the left, the laxative on the right, same table and same shot. Never call the laxative bad — just show the difference in use (daily vs. occasional).</span></figcaption>
-          </figure>
+          <div class="cmp-opt">
+            <div class="cmp-copy">
+              <div class="vsub" style="margin-top:0"><span class="t-es">Opción 3 · vs. laxantes</span><span class="t-en" hidden>Option 3 · vs. Laxatives</span></div>
+              <ul>
+                <li><span class="t-es"><strong>Una experiencia más suave:</strong> los laxantes estimulantes son casi siempre una solución a corto plazo y pegan fuerte. Daily Fiber Mix se apoya en cinco fibras para apoyar la motilidad natural, y el sabor y la experiencia general son más suaves, así que se puede mantener.</span><span class="t-en" hidden><strong>A gentler experience:</strong> stimulant laxatives are mostly a short-term fix and hit hard. Daily Fiber Mix relies on five fibers to support natural motility, and the taste and overall experience are gentler, which makes it sustainable.</span></li>
+                <li><span class="t-es"><strong>Uso diario:</strong> los laxantes no están pensados para autoadministrarse a largo plazo. Daily Fiber Mix es un suplemento de fibra diario que puedes meter en tu rutina de alimentación para mantener la regularidad a través de la dieta.</span><span class="t-en" hidden><strong>Everyday positioning:</strong> laxatives aren't meant for long-term self-use. Daily Fiber Mix is a daily fiber supplement you can build into a long-term eating routine to help maintain regularity through diet.</span></li>
+              </ul>
+            </div>
+            <figure class="cmp-fig">
+              <img src="assets/cmp-laxative.jpg" alt="Framing reference: Daily Fiber Mix on the left, a plain pill bottle and blister pack on the right" loading="lazy">
+              <figcaption><span class="t-es"><strong>Encuadre:</strong> Daily Fiber Mix a la izquierda, el laxante a la derecha, misma mesa y mismo plano. Nada de decir que el laxante es malo: solo muestra la diferencia de uso (diario vs. puntual).</span><span class="t-en" hidden><strong>Framing:</strong> Daily Fiber Mix on the left, the laxative on the right, same table and same shot. Never call the laxative bad — just show the difference in use (daily vs. occasional).</span></figcaption>
+            </figure>
+          </div>
         </div>
       </div>
 
@@ -794,6 +816,15 @@
 
       <div class="vrefs">
         <div class="ref-item">
+          <video controls preload="metadata" playsinline src="videos/ref/7680951544417668383.mp4"></video>
+          <figcaption><span class="t-es">@moralaqueteenamora — antes/después en 18 s</span><span class="t-en" hidden>@moralaqueteenamora — before/after in 18s</span></figcaption>
+          <div class="actions">
+            <a class="btn-mp4" href="videos/ref/7680951544417668383.mp4" download="reference-moralaqueteenamora-beforeafter.mp4" aria-label="Download reference"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></a>
+            <a class="btn-tk" href="https://www.tiktok.com/@moralaqueteenamora/video/7680951544417668383" target="_blank" rel="noopener" aria-label="Open @moralaqueteenamora on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg></a>
+          </div>
+        </div>
+
+        <div class="ref-item">
           <video controls preload="metadata" playsinline src="videos/ref/7445243151876377861.mp4"></video>
           <figcaption>@edenjosephinemangnus</figcaption>
           <div class="actions">
@@ -861,6 +892,70 @@
         </div>
       </div>
     </div>
+    <!-- ===== VIDEO 6 · BATHROOM SKIT ===== -->
+<div class="vcard vwide">
+      <div class="vhead">
+        <span class="no">RECOMMENDED VIDEO 6</span>
+        <h3><span class="t-es">Skit del baño</span><span class="t-en" hidden>Bathroom Skit</span></h3>
+        <p class="role" style="width:100%"><span class="t-es">Formato de humor/actuación: una escena corta y exagerada sobre ir al baño con regularidad, con alguien más de testigo (pareja, amiga, compañera de piso). Tono cómico, sin vulgaridad explícita. Estructura: Hook → Cuerpo → CTA.</span><span class="t-en" hidden>Comedy/acting format: a short, exaggerated scene about going to the bathroom regularly, with a witness (partner, friend, roommate). Comedic tone, nothing explicit. Structure: Hook → Body → CTA.</span></p>
+      </div>
+
+      <p style="grid-column:1/-1;background:#FFF6D6;border:1.5px solid #F5C518;border-radius:10px;padding:10px 12px;margin:2px 0 10px;font-size:.9rem;line-height:1.45"><span class="t-es">🎄 <strong>Ambiente navideño obligatorio (versión diciembre):</strong> decora el baño o la casa con algún detalle navideño (calcetín, luces, gorro de Papá Noel, taza festiva) y usa <strong>música navideña de fondo</strong>. Que el ambiente festivo se vea y se escuche en los primeros 3 segundos.</span><span class="t-en" hidden>🎄 <strong>Christmas setting required (December version):</strong> add a holiday detail to the bathroom or house (stocking, lights, Santa hat, festive mug) and <strong>use Christmas background music</strong>. The holiday mood should be seen and heard in the first 3 seconds.</span></p>
+
+      <div class="vhook">
+        <div class="vsub"><span class="t-es">1 · Hook a usar — Escena de testigo sorprendido</span><span class="t-en" hidden>1 · Hook to Use — Shocked-Witness Scene</span></div>
+        <p style="font-size:.86rem"><span class="t-es">Abre con la reacción exagerada de la otra persona al ver cuántas veces vas al baño — o al verte salir del baño con toda la calma. Cámara fija, dos personajes, sin diálogo largo (elige uno):</span><span class="t-en" hidden>Open on the other person's exaggerated reaction to how often you head to the bathroom — or to you walking out completely unbothered. Fixed camera, two characters, no long dialogue (pick one):</span></p>
+        <div class="quote"><span class="t-es">"Mi [pareja/amiga] se quedó sorprendida de las veces que puedo ir al baño… y de lo rápido que salgo."</span><span class="t-en" hidden>"My [partner/friend] was shocked at how many times I can go… and how fast I come back out."</span></div>
+        <div class="quote"><span class="t-es">"Cuando llevas años estreñida, esto no te pasa. Ahora sí."</span><span class="t-en" hidden>"When you've been backed up for years, this doesn't happen. Now it does."</span></div>
+      </div>
+
+      <div class="vbody">
+        <div class="vsub"><span class="t-es">2 · Cuerpo — el giro y el producto</span><span class="t-en" hidden>2 · Body — The Turn and the Product</span></div>
+
+        <div style="background:#EAF5F0;border:1.5px solid #2F9D6B;border-radius:10px;padding:10px 12px;margin:2px 0 10px;font-size:.84rem;line-height:1.5">
+          <span class="t-es"><strong>OBLIGATORIO</strong> — Que la gracia sea la regularidad, nunca burla del cuerpo ni del baño. Cero vulgaridad, cero chiste escatológico explícito: el humor viene de la reacción exagerada, no del detalle.</span><span class="t-en" hidden><strong>MUST</strong> — The joke is about being regular, never mocking a body or the bathroom. Zero vulgarity, zero explicit toilet humor: the comedy comes from the exaggerated reaction, not the detail.</span>
+        </div>
+
+        <ul>
+          <li><span class="t-es"><strong>El giro:</strong> cambia el plano y explica que el cambio no fue "suerte" ni un laxante, sino fibra todos los días — 6 g en un stick sin sabor.</span><span class="t-en" hidden><strong>The turn:</strong> cut and explain the change wasn't luck or a laxative — it was fiber every day, 6g in one flavorless stick.</span></li>
+          <li><span class="t-es"><strong>Por qué funciona:</strong> 5 fuentes de fibra con trabajos distintos — psyllium para regularidad, PHGG (Low FODMAP) que fermenta lento y no hincha, FOS prebiótica para las bacterias buenas.</span><span class="t-en" hidden><strong>Why it works:</strong> five fiber sources with different jobs — psyllium for regularity, PHGG (low FODMAP) that ferments slowly without bloating, prebiotic FOS for good bacteria.</span></li>
+          <li><span class="t-es"><strong>La escena final:</strong> la otra persona probándolo también, o pidiéndote un stick. Cierra con el producto en la mano y el enlace en pantalla.</span><span class="t-en" hidden><strong>The closing beat:</strong> the other person trying it too, or asking you for a stick. End with the product in hand and the link on screen.</span></li>
+        </ul>
+      </div>
+
+      <div class="vcta">
+        <div class="vsub"><span class="t-es">3 · CTA para usar</span><span class="t-en" hidden>3 · CTA to Use</span></div>
+        <div class="quote"><span class="t-es">"Si tu baño y tu barriga no se llevan bien, empieza por la fibra. Daily Fiber Mix son 6 g de 5 fuentes en un stick sin sabor. Toca el enlace del producto."</span><span class="t-en" hidden>"If your bathroom and your stomach don't get along, start with fiber. Daily Fiber Mix is 6g from five sources in one flavorless stick. Tap the product link."</span></div>
+      </div>
+
+      <div class="vrefs">
+        <div class="ref-item">
+          <video controls preload="metadata" playsinline src="videos/ref/7677752689077259534.mp4"></video>
+          <figcaption><span class="t-es">@construyetucuerpo2025 — skit con testigo sorprendido</span><span class="t-en" hidden>@construyetucuerpo2025 — skit with a shocked witness</span></figcaption>
+          <div class="actions">
+            <a class="btn-mp4" href="videos/ref/7677752689077259534.mp4" download="reference-bathroom-skit-01.mp4" aria-label="Download reference"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></a>
+            <a class="btn-tk" href="https://www.tiktok.com/@construyetucuerpo2025/video/7677752689077259534" target="_blank" rel="noopener" aria-label="Open @construyetucuerpo2025 on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg></a>
+          </div>
+        </div>
+        <div class="ref-item">
+          <video controls preload="metadata" playsinline src="videos/ref/7713704840496532767.mp4"></video>
+          <figcaption><span class="t-es">@margaretdancenunez — escena en casa, tono cercano</span><span class="t-en" hidden>@margaretdancenunez — at-home scene, warm tone</span></figcaption>
+          <div class="actions">
+            <a class="btn-mp4" href="videos/ref/7713704840496532767.mp4" download="reference-bathroom-skit-02.mp4" aria-label="Download reference"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></a>
+            <a class="btn-tk" href="https://www.tiktok.com/@margaretdancenunez/video/7713704840496532767" target="_blank" rel="noopener" aria-label="Open @margaretdancenunez on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg></a>
+          </div>
+        </div>
+        <div class="ref-item">
+          <video controls preload="metadata" playsinline src="videos/ref/7713326753959120159.mp4"></video>
+          <figcaption><span class="t-es">@margaretdancenunez — fibra prebiótica + rutina</span><span class="t-en" hidden>@margaretdancenunez — prebiotic fiber + routine</span></figcaption>
+          <div class="actions">
+            <a class="btn-mp4" href="videos/ref/7713326753959120159.mp4" download="reference-bathroom-skit-03.mp4" aria-label="Download reference"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></a>
+            <a class="btn-tk" href="https://www.tiktok.com/@margaretdancenunez/video/7713326753959120159" target="_blank" rel="noopener" aria-label="Open @margaretdancenunez on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <!-- ===== OPTIONAL FORMATS (collapsed accordions) ===== -->
     <details class="acc">
       <summary><span><span class="t-es">Formato opcional — Reseña de psicología inversa en el coche</span><span class="t-en" hidden>Optional format — In-Car Reverse-Psychology Review</span></span> <span class="chev">&rsaquo;</span></summary>
