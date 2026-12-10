@@ -226,10 +226,13 @@
   .vcard.cmpcard .quote{font-size:.9rem;line-height:1.55}
   .vcard.cmpcard .cmp-main li{font-size:.9rem;line-height:1.55;margin-bottom:8px}
   .vcard.cmpcard .cmp-fig figcaption{font-size:.82rem;line-height:1.5}
+  .vcard.painA .vrefs{grid-template-columns:repeat(2,minmax(0,1fr));max-width:480px}
+  .vcard.cmpcard .vrefs{grid-template-columns:repeat(4,minmax(0,1fr));max-width:980px}
   @media(max-width:980px){
     .vcard.cmpcard{width:calc(100vw - 32px)}
     .cmpgrid{grid-template-columns:1fr}
     .cmp-opt{grid-template-columns:1fr}
+    .vcard.cmpcard .vrefs{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}
   }
 
   .vbody{background:var(--bg,#f6f7f8);border-radius:12px;padding:12px 14px;margin-top:2px}
@@ -555,12 +558,12 @@
 <section id="content">
   <div class="sec-tag"><span class="t-es">Contenido</span><span class="t-en" hidden>Content</span></div>
   <h2><span class="t-es">Crea los videos sugeridos</span><span class="t-en" hidden>Please create the suggested videos</span></h2>
-  <p style="margin-bottom:14px;font-size:.95rem"><span class="t-es">A · Puntos de dolor — mujer latina · B · Puntos de dolor — experto/a en salud · Comparación de producto (Metamucil / chía / laxantes) · Revelado silencioso de cuerpo antes/después · Educación sobre la fibra · Skit del baño. Al final dejamos tres formatos opcionales en acordeón (reseña en el coche, festín navideño y revelado antes/después): ábrelos si te encajan, y si quieres otro formato propón tu idea a nuestro equipo antes de grabar.</span><span class="t-en" hidden>A · Pain Points — Latina woman · B · Pain Points — Health/medical expert · Product Comparison (Metamucil / chia / laxatives) · Silent Before-and-After Body Reveal · Fiber Education · Bathroom Skit. Three optional formats sit in a collapsible accordion at the end (In-Car Review, Holiday Feast, Before-and-After Result Reveal) — open them if they fit you, and for any other format pitch your idea to our team before filming.</span></p>
+  <p style="margin-bottom:14px;font-size:.95rem"><span class="t-es">A · Puntos de dolor — mujer latina · B · Puntos de dolor — experto/a en salud · Comparación de producto (Metamucil / chía / laxantes) · Skit del baño · Revelado silencioso de cuerpo antes/después · Educación sobre la fibra. Al final dejamos tres formatos opcionales en acordeón (reseña en el coche, festín navideño y revelado antes/después): ábrelos si te encajan, y si quieres otro formato propón tu idea a nuestro equipo antes de grabar.</span><span class="t-en" hidden>A · Pain Points — Latina woman · B · Pain Points — Health/medical expert · Product Comparison (Metamucil / chia / laxatives) · Bathroom Skit · Silent Before-and-After Body Reveal · Fiber Education. Three optional formats sit in a collapsible accordion at the end (In-Car Review, Holiday Feast, Before-and-After Result Reveal) — open them if they fit you, and for any other format pitch your idea to our team before filming.</span></p>
 
   <div class="vgrid">
 
     <!-- ===== VIDEO 1 · PAIN POINTS A (Latina woman) ===== -->
-<div class="vcard vwide">
+<div class="vcard vwide painA">
       <div class="vhead">
         <span class="no">RECOMMENDED VIDEO 1</span>
         <h3><span class="t-es">A · Puntos de dolor — Mujer latina</span><span class="t-en" hidden>A · Pain Points — Latina Woman</span></h3>
@@ -598,7 +601,24 @@
         <div class="quote"><span class="t-es"><strong>Ángulo experiencia:</strong> "Ya no me levanto hinchada ni con esa barriga pesada. Si te pasa lo mismo, toca el enlace y prueba Daily Fiber Mix."</span><span class="t-en" hidden><strong>Experience angle:</strong> "I don't wake up bloated or with that heavy belly anymore. If that's you too, tap the link and try Daily Fiber Mix."</span></div>
       </div>
 
-      <p style="grid-column:1/-1;font-size:.8rem;color:var(--muted);line-height:1.5;margin:6px 0 0"><span class="t-es">Referencias: este perfil no lleva video propio — usa el tono y el ritmo de las referencias del Video 2 (B · experto/a en salud), grabando en primera persona.</span><span class="t-en" hidden>References: this version has no dedicated clip — borrow the tone and pacing from the Video 2 references (B · health expert) and keep it in first person.</span></p>
+      <div class="vrefs">
+        <div class="ref-item">
+          <video controls preload="metadata" playsinline src="videos/ref/7705251255169355039.mp4"></video>
+          <figcaption><span class="t-es">@raquelfindss — dolor y rutina en primera persona (75 s)</span><span class="t-en" hidden>@raquelfindss — pain points + routine, first person (75s)</span></figcaption>
+          <div class="actions">
+            <a class="btn-mp4" href="videos/ref/7705251255169355039.mp4" download="reference-raquelfindss-painpoints.mp4" aria-label="Download reference"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></a>
+            <a class="btn-tk" href="https://www.tiktok.com/@raquelfindss/video/7705251255169355039" target="_blank" rel="noopener" aria-label="Open @raquelfindss on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg></a>
+          </div>
+        </div>
+        <div class="ref-item">
+          <video controls preload="metadata" playsinline src="videos/ref/7709137590074559757.mp4"></video>
+          <figcaption><span class="t-es">@byaliciawellness — «¿Tomas fibra?» (63 s)</span><span class="t-en" hidden>@byaliciawellness — “Do you take fiber?” (63s)</span></figcaption>
+          <div class="actions">
+            <a class="btn-mp4" href="videos/ref/7709137590074559757.mp4" download="reference-byalicia-fiber.mp4" aria-label="Download reference"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></a>
+            <a class="btn-tk" href="https://www.tiktok.com/@byaliciawellness/video/7709137590074559757" target="_blank" rel="noopener" aria-label="Open @byaliciawellness on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg></a>
+          </div>
+        </div>
+      </div>
     </div>
 
     <!-- ===== VIDEO 2 · PAIN POINTS B (health/medical expert) ===== -->
@@ -788,119 +808,21 @@
             </a>
           </div>
         </div>
-      </div>
-    </div>
-
-    <!-- ===== VIDEO 4 · SILENT BODY REVEAL ===== -->
-<div class="vcard">
-      <div class="vhead">
-        <span class="no">RECOMMENDED VIDEO 4</span>
-        <h3><span class="t-es">Revelado silencioso de cuerpo antes/después</span><span class="t-en" hidden>Silent Before-and-After Body Reveal</span></h3>
-        <p class="role" style="width:100%"><span class="t-es">Material pasado del vientre hinchado en luz más oscura → vientre más plano actual y físico seguro en luz brillante → revelado del producto Daily Fiber Mix → CTA en pantalla.</span><span class="t-en" hidden>Past bloated-stomach footage in darker lighting → current flatter-looking stomach and confident physique in bright lighting → Daily Fiber Mix product reveal → on-screen CTA.</span></p>
-      </div>
-
-      <p style="grid-column:1/-1;background:#FDECEC;border:1.5px solid #E04F4F;border-radius:10px;padding:10px 12px;margin:2px 0 10px;font-size:.9rem;line-height:1.45"><span class="t-es">🚨 <strong>OBLIGATORIO — el cuerpo tiene que verse:</strong> el antes y el después deben mostrar tu cuerpo de verdad (mínimo de la cintura a los muslos; mejor cuerpo completo). No vale solo la cara, ni taparlo con ropa holgada, una manta o un ángulo que lo esconda. Graba las dos tomas con la misma cámara, la misma distancia y el mismo encuadre, para que la diferencia se vea real y no forzada.</span><span class="t-en" hidden>🚨 <strong>MUST — the body has to be on camera:</strong> both the before and the after must actually show your body (at minimum waist-to-thigh; full body preferred). A face-only shot does not count, and do not hide it behind baggy clothes, a blanket or a flattering angle. Shoot both takes with the same camera, same distance and same framing so the difference reads as real.</span></p>
-
-      <div class="vhook">
-        <div class="vsub"><span class="t-es">Hook para usar — Contraste de cuerpo a pantalla completa</span><span class="t-en" hidden>Hook to Use — Full-screen body contrast</span></div>
-        <p style="font-size:.86rem"><span class="t-es">Abre de inmediato con tu material "antes" más fuerte a pantalla completa: sin introducción, voz en off ni plano del producto. El contraste visual debe detener el scroll. Muestra el material antiguo de tu vientre hinchado, llenando la pantalla, en una luz más oscura y moody.</span><span class="t-en" hidden>Start immediately with your strongest full-screen "before" footage—no introduction, voiceover, or product shot—so the visual contrast stops the scroll. Show older footage of your stomach looking or feeling bloated. Let the footage fill the screen, keep it in darker, moodier lighting.</span></p>
-      </div>
-
-      <div class="vbody">
-        <div class="vsub"><span class="t-es">Cuerpo</span><span class="t-en" hidden>Body</span></div>
-        <ul>
-          <li><span class="t-es"><strong>Corta a tu estado actual.</strong> Vientre de aspecto más plano y físico seguro. Usa un atuendo que muestre claramente tu abdomen y graba con una luz brillante y favorecedora.</span><span class="t-en" hidden><strong>Cut to your current physique.</strong> A flatter-looking stomach and confident physique. Wear an outfit that clearly shows your midsection and film in bright, flattering light.</span></li>
-          <li><span class="t-es"><strong>Revela el producto.</strong> Presenta Daily Fiber Mix y cómo encaja en tu rutina diaria; cada stick tiene 6 g de fibra (unas 20 frambuesas) y fibra prebiótica.</span><span class="t-en" hidden><strong>Reveal the product.</strong> Introduce Daily Fiber Mix and how it fits your daily routine; each stick has 6g of fiber (about 20 raspberries) and prebiotic fiber.</span></li>
-        </ul>
-      </div>
-
-      <div class="vcta">
-        <div class="vsub"><span class="t-es">CTA para usar</span><span class="t-en" hidden>CTA to Use</span></div>
-            <div class="quote"><span class="t-es">Sostén Daily Fiber Mix y cierra con un primer plano claro del producto.</span><span class="t-en" hidden>Hold up Daily Fiber Mix and finish with a clear product close-up.</span></div>
-      </div>
-
-      <div class="vrefs">
-        <div class="ref-item">
-          <video controls preload="metadata" playsinline src="videos/ref/7680951544417668383.mp4"></video>
-          <figcaption><span class="t-es">@moralaqueteenamora — antes/después en 18 s</span><span class="t-en" hidden>@moralaqueteenamora — before/after in 18s</span></figcaption>
+              <div class="ref-item">
+          <video controls preload="metadata" playsinline src="videos/ref/7696986141597224222.mp4"></video>
+          <figcaption><span class="t-es">@theaustinbrown — «sin sabor y fácil» (52 s)</span><span class="t-en" hidden>@theaustinbrown — “flavorless & easy” (52s)</span></figcaption>
           <div class="actions">
-            <a class="btn-mp4" href="videos/ref/7680951544417668383.mp4" download="reference-moralaqueteenamora-beforeafter.mp4" aria-label="Download reference"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></a>
-            <a class="btn-tk" href="https://www.tiktok.com/@moralaqueteenamora/video/7680951544417668383" target="_blank" rel="noopener" aria-label="Open @moralaqueteenamora on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg></a>
-          </div>
-        </div>
-
-        <div class="ref-item">
-          <video controls preload="metadata" playsinline src="videos/ref/7445243151876377861.mp4"></video>
-          <figcaption>@edenjosephinemangnus</figcaption>
-          <div class="actions">
-            <a class="btn-mp4" href="videos/ref/7445243151876377861.mp4" download="reference-eden.mp4" aria-label="Download reference"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></a>
-            <a class="btn-tk" href="https://www.tiktok.com/@edenjosephinemangnus/video/7445243151876377861" target="_blank" rel="noopener" aria-label="Open @edenjosephinemangnus on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg></a>
-          </div>
-        </div>
-        <div class="ref-item">
-          <video controls preload="metadata" playsinline src="videos/ref/7704406678627699998.mp4"></video>
-          <figcaption>@britneyst04</figcaption>
-          <div class="actions">
-            <a class="btn-mp4" href="videos/ref/7704406678627699998.mp4" download="reference-britneyst04.mp4" aria-label="Download reference"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></a>
-            <a class="btn-tk" href="https://www.tiktok.com/@britneyst04/video/7704406678627699998" target="_blank" rel="noopener" aria-label="Open @britneyst04 on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg></a>
+            <a class="btn-mp4" href="videos/ref/7696986141597224222.mp4" download="reference-theaustinbrown-flavorless.mp4" aria-label="Download reference"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></a>
+            <a class="btn-tk" href="https://www.tiktok.com/@theaustinbrown/video/7696986141597224222" target="_blank" rel="noopener" aria-label="Open @theaustinbrown on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg></a>
           </div>
         </div>
       </div>
     </div>
-    <!-- ===== VIDEO 5 · FIBER EDUCATION ===== -->
-<div class="vcard">
-      <div class="vhead">
-        <span class="no">RECOMMENDED VIDEO 5</span>
-        <h3><span class="t-es">Educación sobre la fibra</span><span class="t-en" hidden>Fiber Education</span></h3>
-        <p class="role" style="width:100%"><span class="t-es">Elige uno de los dos enfoques educativos: punto de dolor sencillo + solución, o desglose educativo específico. Luego presenta Daily Fiber Mix, muestra cómo lo usas y cierra con CTA.</span><span class="t-en" hidden>Choose one educational approach: simple pain point + solution, or a specific educational breakdown. Then introduce Daily Fiber Mix, show how you use it, and close with a CTA.</span></p>
-      </div>
 
-      <div class="vhook">
-        <div class="vsub"><span class="t-es">Opción A — Punto de dolor sencillo + solución</span><span class="t-en" hidden>Option A — Simple Pain Point + Solution</span></div>
-        <p style="font-size:.86rem"><span class="t-es">Usa frases rápidas de síntoma y respuesta. Muestra un punto de dolor por corte y conéctalo de inmediato con la fibra, sin introducción ni explicación larga:</span><span class="t-en" hidden>Use quick symptom-and-answer statements. Show one pain point per cut and immediately connect it to fiber—no introduction or lengthy explanation:</span></p>
-        <div class="quote"><span class="t-es">"¿Te cuesta regularidad? Revisa tu fibra. ¿Sientes que siempre estás estreñida o hinchada? Revisa tu fibra. ¿Vuelves a tener hambre demasiado pronto? Revisa tu fibra."</span><span class="t-en" hidden>"Having trouble staying regular? Check your fiber. Always feeling backed up or bloated? Check your fiber. Getting hungry again too quickly? Check your fiber."</span></div>
-        <div class="vsub" style="margin-top:14px"><span class="t-es">Opción B — Desglose educativo específico</span><span class="t-en" hidden>Option B — Specific Educational Breakdown</span></div>
-        <p style="font-size:.86rem"><span class="t-es">Abre con una afirmación que desmienta un mito, como "No toda la hinchazón es igual", luego muestra los distintos tipos como etiquetas claras en pantalla antes de explicar cada uno:</span><span class="t-en" hidden>Open with a myth-busting statement such as "Not all bloating is the same," then display the different types as clear on-screen labels before explaining each one:</span></p>
-        <div class="quote"><span class="t-es">"No toda la hinchazón es igual — y el enfoque adecuado depende de cuándo aparece."</span><span class="t-en" hidden>"Not all bloating is the same—and the right approach depends on when it happens."</span></div>
-      </div>
-
-      <div class="vbody">
-        <div class="vsub"><span class="t-es">Cuerpo</span><span class="t-en" hidden>Body</span></div>
-        <ul>
-          <li><span class="t-es"><strong>Opción A:</strong> explica brevemente que la fibra apoya las evacuaciones regulares, la salud digestiva y la saciedad duradera. Presenta Daily Fiber Mix como una forma fácil de añadir 6 g de fibra a una bebida o comida que ya tengas en tu rutina.</span><span class="t-en" hidden><strong>Option A:</strong> briefly explain that fiber supports regular bowel movements, digestive health, and lasting fullness. Introduce Daily Fiber Mix as an easy way to add 6g of fiber to a drink or food already in your routine.</span></li>
-          <li><span class="t-es"><strong>Opción B:</strong> usa tres secciones cortas y etiquetadas: <strong>"Plano por la mañana, hinchada por la noche"</strong> — puede relacionarse con fermentación o motilidad más lenta; vigila alimentos que suelen generar gases, como el ajo. <strong>"Hinchada después de solo unos bocados"</strong> — puede relacionarse con digestión más que con gases; come despacio y evita tomar mucho líquido con la comida. <strong>"Hinchada al despertar"</strong> — puede estar conectada con evacuaciones irregulares; una ingesta constante de fibra puede apoyar la regularidad. Cierra mostrando Daily Fiber Mix añadido a tu bebida habitual.</span><span class="t-en" hidden><strong>Option B:</strong> use three short, clearly labeled sections: <strong>"Flat in the morning, bloated by night"</strong> — may be related to fermentation or slower motility; pay attention to foods that commonly trigger gas, such as garlic. <strong>"Bloated after only a few bites"</strong> — may relate to digestion rather than gas; slow down while eating and avoid drinking large amounts of fluid with the meal. <strong>"Bloated when you wake up"</strong> — may be connected to irregular bowel movements; consistent fiber intake can help support regularity. End by showing Daily Fiber Mix being added to your usual drink.</span></li>
-        </ul>
-      </div>
-
-      <div class="vcta">
-        <div class="vsub"><span class="t-es">CTA para usar</span><span class="t-en" hidden>CTA to Use</span></div>
-            <div class="quote"><span class="t-es"><strong>Opción A:</strong> "Si alguno de estos te suena familiar, quizás sea momento de tomarte más en serio tu fibra diaria. Toca el enlace del producto para saber más."</span><span class="t-en" hidden><strong>Option A:</strong> "If one of these sounds familiar, it may be time to take your daily fiber more seriously. Tap the product link to learn more."</span></div>
-            <div class="quote"><span class="t-es"><strong>Opción B:</strong> "Si la irregularidad forma parte de tu patrón de hinchazón, apoyar tu ingesta diaria de fibra puede ser un buen punto de partida. Toca el enlace del producto para saber más."</span><span class="t-en" hidden><strong>Option B:</strong> "If irregularity is part of your bloating pattern, supporting your daily fiber intake may be a helpful place to start. Tap the product link to learn more."</span></div>
-      </div>
-
-      <div class="vrefs">
-        <div class="ref-item">
-          <video controls preload="metadata" playsinline src="videos/ref/7543949953274580255.mp4"></video>
-          <figcaption>@viyouth.usa</figcaption>
-          <div class="actions">
-            <a class="btn-mp4" href="videos/ref/7543949953274580255.mp4" download="reference-viyouth.mp4" aria-label="Download reference"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></a>
-            <a class="btn-tk" href="https://www.tiktok.com/@viyouth.usa/video/7543949953274580255" target="_blank" rel="noopener" aria-label="Open @viyouth.usa on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg></a>
-          </div>
-        </div>
-        <div class="ref-item">
-          <video controls preload="metadata" playsinline src="videos/ref/7675139763594186014.mp4"></video>
-          <figcaption>@sam.tahan</figcaption>
-          <div class="actions">
-            <a class="btn-mp4" href="videos/ref/7675139763594186014.mp4" download="reference-sam-tahan.mp4" aria-label="Download reference"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></a>
-            <a class="btn-tk" href="https://www.tiktok.com/@sam.tahan/video/7675139763594186014" target="_blank" rel="noopener" aria-label="Open @sam.tahan on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg></a>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- ===== VIDEO 6 · BATHROOM SKIT ===== -->
+    <!-- ===== VIDEO 4 · BATHROOM SKIT ===== -->
 <div class="vcard vwide">
       <div class="vhead">
-        <span class="no">RECOMMENDED VIDEO 6</span>
+        <span class="no">RECOMMENDED VIDEO 4</span>
         <h3><span class="t-es">Skit del baño</span><span class="t-en" hidden>Bathroom Skit</span></h3>
         <p class="role" style="width:100%"><span class="t-es">Formato de humor/actuación: una escena corta y exagerada sobre ir al baño con regularidad, con alguien más de testigo (pareja, amiga, compañera de piso). Tono cómico, sin vulgaridad explícita. Estructura: Hook → Cuerpo → CTA.</span><span class="t-en" hidden>Comedy/acting format: a short, exaggerated scene about going to the bathroom regularly, with a witness (partner, friend, roommate). Comedic tone, nothing explicit. Structure: Hook → Body → CTA.</span></p>
       </div>
@@ -961,6 +883,112 @@
       </div>
     </div>
 
+    <!-- ===== VIDEO 5 · SILENT BODY REVEAL ===== -->
+<div class="vcard">
+      <div class="vhead">
+        <span class="no">RECOMMENDED VIDEO 5</span>
+        <h3><span class="t-es">Revelado silencioso de cuerpo antes/después</span><span class="t-en" hidden>Silent Before-and-After Body Reveal</span></h3>
+        <p class="role" style="width:100%"><span class="t-es">Material pasado del vientre hinchado en luz más oscura → vientre más plano actual y físico seguro en luz brillante → revelado del producto Daily Fiber Mix → CTA en pantalla.</span><span class="t-en" hidden>Past bloated-stomach footage in darker lighting → current flatter-looking stomach and confident physique in bright lighting → Daily Fiber Mix product reveal → on-screen CTA.</span></p>
+      </div>
+
+      <p style="grid-column:1/-1;background:#FDECEC;border:1.5px solid #E04F4F;border-radius:10px;padding:10px 12px;margin:2px 0 10px;font-size:.9rem;line-height:1.45"><span class="t-es">🚨 <strong>OBLIGATORIO — el cuerpo tiene que verse:</strong> el antes y el después deben mostrar tu cuerpo de verdad (mínimo de la cintura a los muslos; mejor cuerpo completo). No vale solo la cara, ni taparlo con ropa holgada, una manta o un ángulo que lo esconda. Graba las dos tomas con la misma cámara, la misma distancia y el mismo encuadre, para que la diferencia se vea real y no forzada.</span><span class="t-en" hidden>🚨 <strong>MUST — the body has to be on camera:</strong> both the before and the after must actually show your body (at minimum waist-to-thigh; full body preferred). A face-only shot does not count, and do not hide it behind baggy clothes, a blanket or a flattering angle. Shoot both takes with the same camera, same distance and same framing so the difference reads as real.</span></p>
+
+      <div class="vhook">
+        <div class="vsub"><span class="t-es">Hook para usar — Contraste de cuerpo a pantalla completa</span><span class="t-en" hidden>Hook to Use — Full-screen body contrast</span></div>
+        <p style="font-size:.86rem"><span class="t-es">Abre de inmediato con tu material "antes" más fuerte a pantalla completa: sin introducción, voz en off ni plano del producto. El contraste visual debe detener el scroll. Muestra el material antiguo de tu vientre hinchado, llenando la pantalla, en una luz más oscura y moody.</span><span class="t-en" hidden>Start immediately with your strongest full-screen "before" footage—no introduction, voiceover, or product shot—so the visual contrast stops the scroll. Show older footage of your stomach looking or feeling bloated. Let the footage fill the screen, keep it in darker, moodier lighting.</span></p>
+      </div>
+
+      <div class="vbody">
+        <div class="vsub"><span class="t-es">Cuerpo</span><span class="t-en" hidden>Body</span></div>
+        <ul>
+          <li><span class="t-es"><strong>Corta a tu estado actual.</strong> Vientre de aspecto más plano y físico seguro. Usa un atuendo que muestre claramente tu abdomen y graba con una luz brillante y favorecedora.</span><span class="t-en" hidden><strong>Cut to your current physique.</strong> A flatter-looking stomach and confident physique. Wear an outfit that clearly shows your midsection and film in bright, flattering light.</span></li>
+          <li><span class="t-es"><strong>Revela el producto.</strong> Presenta Daily Fiber Mix y cómo encaja en tu rutina diaria; cada stick tiene 6 g de fibra (unas 20 frambuesas) y fibra prebiótica.</span><span class="t-en" hidden><strong>Reveal the product.</strong> Introduce Daily Fiber Mix and how it fits your daily routine; each stick has 6g of fiber (about 20 raspberries) and prebiotic fiber.</span></li>
+        </ul>
+      </div>
+
+      <div class="vcta">
+        <div class="vsub"><span class="t-es">CTA para usar</span><span class="t-en" hidden>CTA to Use</span></div>
+            <div class="quote"><span class="t-es">Sostén Daily Fiber Mix y cierra con un primer plano claro del producto.</span><span class="t-en" hidden>Hold up Daily Fiber Mix and finish with a clear product close-up.</span></div>
+      </div>
+
+      <div class="vrefs">
+        <div class="ref-item">
+          <video controls preload="metadata" playsinline src="videos/ref/7680951544417668383.mp4"></video>
+          <figcaption><span class="t-es">@moralaqueteenamora — antes/después en 18 s</span><span class="t-en" hidden>@moralaqueteenamora — before/after in 18s</span></figcaption>
+          <div class="actions">
+            <a class="btn-mp4" href="videos/ref/7680951544417668383.mp4" download="reference-moralaqueteenamora-beforeafter.mp4" aria-label="Download reference"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></a>
+            <a class="btn-tk" href="https://www.tiktok.com/@moralaqueteenamora/video/7680951544417668383" target="_blank" rel="noopener" aria-label="Open @moralaqueteenamora on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg></a>
+          </div>
+        </div>
+
+        <div class="ref-item">
+          <video controls preload="metadata" playsinline src="videos/ref/7701176668773272846.mp4"></video>
+          <figcaption>@larealmunequita</figcaption>
+          <div class="actions">
+            <a class="btn-mp4" href="videos/ref/7701176668773272846.mp4" download="reference-larealmunequita.mp4" aria-label="Download reference"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></a>
+            <a class="btn-tk" href="https://www.tiktok.com/@larealmunequita/video/7701176668773272846" target="_blank" rel="noopener" aria-label="Open @larealmunequita on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg></a>
+          </div>
+        </div>
+        <div class="ref-item">
+          <video controls preload="metadata" playsinline src="videos/ref/7704406678627699998.mp4"></video>
+          <figcaption>@britneyst04</figcaption>
+          <div class="actions">
+            <a class="btn-mp4" href="videos/ref/7704406678627699998.mp4" download="reference-britneyst04.mp4" aria-label="Download reference"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></a>
+            <a class="btn-tk" href="https://www.tiktok.com/@britneyst04/video/7704406678627699998" target="_blank" rel="noopener" aria-label="Open @britneyst04 on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ===== VIDEO 6 · FIBER EDUCATION ===== -->
+<div class="vcard">
+      <div class="vhead">
+        <span class="no">RECOMMENDED VIDEO 6</span>
+        <h3><span class="t-es">Educación sobre la fibra</span><span class="t-en" hidden>Fiber Education</span></h3>
+        <p class="role" style="width:100%"><span class="t-es">Elige uno de los dos enfoques educativos: punto de dolor sencillo + solución, o desglose educativo específico. Luego presenta Daily Fiber Mix, muestra cómo lo usas y cierra con CTA.</span><span class="t-en" hidden>Choose one educational approach: simple pain point + solution, or a specific educational breakdown. Then introduce Daily Fiber Mix, show how you use it, and close with a CTA.</span></p>
+      </div>
+
+      <div class="vhook">
+        <div class="vsub"><span class="t-es">Opción A — Punto de dolor sencillo + solución</span><span class="t-en" hidden>Option A — Simple Pain Point + Solution</span></div>
+        <p style="font-size:.86rem"><span class="t-es">Usa frases rápidas de síntoma y respuesta. Muestra un punto de dolor por corte y conéctalo de inmediato con la fibra, sin introducción ni explicación larga:</span><span class="t-en" hidden>Use quick symptom-and-answer statements. Show one pain point per cut and immediately connect it to fiber—no introduction or lengthy explanation:</span></p>
+        <div class="quote"><span class="t-es">"¿Te cuesta regularidad? Revisa tu fibra. ¿Sientes que siempre estás estreñida o hinchada? Revisa tu fibra. ¿Vuelves a tener hambre demasiado pronto? Revisa tu fibra."</span><span class="t-en" hidden>"Having trouble staying regular? Check your fiber. Always feeling backed up or bloated? Check your fiber. Getting hungry again too quickly? Check your fiber."</span></div>
+        <div class="vsub" style="margin-top:14px"><span class="t-es">Opción B — Desglose educativo específico</span><span class="t-en" hidden>Option B — Specific Educational Breakdown</span></div>
+        <p style="font-size:.86rem"><span class="t-es">Abre con una afirmación que desmienta un mito, como "No toda la hinchazón es igual", luego muestra los distintos tipos como etiquetas claras en pantalla antes de explicar cada uno:</span><span class="t-en" hidden>Open with a myth-busting statement such as "Not all bloating is the same," then display the different types as clear on-screen labels before explaining each one:</span></p>
+        <div class="quote"><span class="t-es">"No toda la hinchazón es igual — y el enfoque adecuado depende de cuándo aparece."</span><span class="t-en" hidden>"Not all bloating is the same—and the right approach depends on when it happens."</span></div>
+      </div>
+
+      <div class="vbody">
+        <div class="vsub"><span class="t-es">Cuerpo</span><span class="t-en" hidden>Body</span></div>
+        <ul>
+          <li><span class="t-es"><strong>Opción A:</strong> explica brevemente que la fibra apoya las evacuaciones regulares, la salud digestiva y la saciedad duradera. Presenta Daily Fiber Mix como una forma fácil de añadir 6 g de fibra a una bebida o comida que ya tengas en tu rutina.</span><span class="t-en" hidden><strong>Option A:</strong> briefly explain that fiber supports regular bowel movements, digestive health, and lasting fullness. Introduce Daily Fiber Mix as an easy way to add 6g of fiber to a drink or food already in your routine.</span></li>
+          <li><span class="t-es"><strong>Opción B:</strong> usa tres secciones cortas y etiquetadas: <strong>"Plano por la mañana, hinchada por la noche"</strong> — puede relacionarse con fermentación o motilidad más lenta; vigila alimentos que suelen generar gases, como el ajo. <strong>"Hinchada después de solo unos bocados"</strong> — puede relacionarse con digestión más que con gases; come despacio y evita tomar mucho líquido con la comida. <strong>"Hinchada al despertar"</strong> — puede estar conectada con evacuaciones irregulares; una ingesta constante de fibra puede apoyar la regularidad. Cierra mostrando Daily Fiber Mix añadido a tu bebida habitual.</span><span class="t-en" hidden><strong>Option B:</strong> use three short, clearly labeled sections: <strong>"Flat in the morning, bloated by night"</strong> — may be related to fermentation or slower motility; pay attention to foods that commonly trigger gas, such as garlic. <strong>"Bloated after only a few bites"</strong> — may relate to digestion rather than gas; slow down while eating and avoid drinking large amounts of fluid with the meal. <strong>"Bloated when you wake up"</strong> — may be connected to irregular bowel movements; consistent fiber intake can help support regularity. End by showing Daily Fiber Mix being added to your usual drink.</span></li>
+        </ul>
+      </div>
+
+      <div class="vcta">
+        <div class="vsub"><span class="t-es">CTA para usar</span><span class="t-en" hidden>CTA to Use</span></div>
+            <div class="quote"><span class="t-es"><strong>Opción A:</strong> "Si alguno de estos te suena familiar, quizás sea momento de tomarte más en serio tu fibra diaria. Toca el enlace del producto para saber más."</span><span class="t-en" hidden><strong>Option A:</strong> "If one of these sounds familiar, it may be time to take your daily fiber more seriously. Tap the product link to learn more."</span></div>
+            <div class="quote"><span class="t-es"><strong>Opción B:</strong> "Si la irregularidad forma parte de tu patrón de hinchazón, apoyar tu ingesta diaria de fibra puede ser un buen punto de partida. Toca el enlace del producto para saber más."</span><span class="t-en" hidden><strong>Option B:</strong> "If irregularity is part of your bloating pattern, supporting your daily fiber intake may be a helpful place to start. Tap the product link to learn more."</span></div>
+      </div>
+
+      <div class="vrefs">
+        <div class="ref-item">
+          <video controls preload="metadata" playsinline src="videos/ref/7543949953274580255.mp4"></video>
+          <figcaption>@viyouth.usa</figcaption>
+          <div class="actions">
+            <a class="btn-mp4" href="videos/ref/7543949953274580255.mp4" download="reference-viyouth.mp4" aria-label="Download reference"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></a>
+            <a class="btn-tk" href="https://www.tiktok.com/@viyouth.usa/video/7543949953274580255" target="_blank" rel="noopener" aria-label="Open @viyouth.usa on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg></a>
+          </div>
+        </div>
+        <div class="ref-item">
+          <video controls preload="metadata" playsinline src="videos/ref/7675139763594186014.mp4"></video>
+          <figcaption>@sam.tahan</figcaption>
+          <div class="actions">
+            <a class="btn-mp4" href="videos/ref/7675139763594186014.mp4" download="reference-sam-tahan.mp4" aria-label="Download reference"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></a>
+            <a class="btn-tk" href="https://www.tiktok.com/@sam.tahan/video/7675139763594186014" target="_blank" rel="noopener" aria-label="Open @sam.tahan on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
     <!-- ===== OPTIONAL FORMATS (collapsed accordions) ===== -->
     <details class="acc">
       <summary><span><span class="t-es">Formato opcional — Reseña de psicología inversa en el coche</span><span class="t-en" hidden>Optional format — In-Car Reverse-Psychology Review</span></span> <span class="chev">&rsaquo;</span></summary>
@@ -1226,13 +1254,13 @@
     </div>
 
     <div class="ref-item">
-      <video controls preload="metadata" playsinline src="videos/ref/7445243151876377861.mp4"></video>
-      <figcaption>@edenjosephinemangnus</figcaption>
+      <video controls preload="metadata" playsinline src="videos/ref/7701176668773272846.mp4"></video>
+      <figcaption>@larealmunequita</figcaption>
       <div class="actions">
-        <a class="btn-mp4" href="videos/ref/7445243151876377861.mp4" download="reference-eden.mp4">
+        <a class="btn-mp4" href="videos/ref/7701176668773272846.mp4" download="reference-larealmunequita.mp4">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg>
         </a>
-        <a class="btn-tk" href="https://www.tiktok.com/@edenjosephinemangnus/video/7445243151876377861" target="_blank" rel="noopener">
+        <a class="btn-tk" href="https://www.tiktok.com/@larealmunequita/video/7701176668773272846" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 7.1c-2.1 0-3.8-1.7-3.9-3.8V3h-3v10.4a2.6 2.6 0 1 1-2.6-2.6c.2 0 .5 0 .7.1V7.7a6 6 0 1 0 4.9 5.9v-4.9a7 7 0 0 0 3.9 1.2v-2.8z"/></svg>
         </a>
       </div>
