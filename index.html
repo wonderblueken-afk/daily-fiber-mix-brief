@@ -67,8 +67,8 @@
   .benefit strong{color:var(--green-d)}
 
   /* ===== Why three columns ===== */
-  .why-grid{display:grid;gap:8px;grid-template-columns:repeat(3,1fr)}
-  @media(min-width:720px){.why-grid{gap:14px;grid-template-columns:repeat(3,1fr)}}
+  .why-grid{display:grid;gap:8px;grid-template-columns:1fr}
+  @media(min-width:720px){.why-grid{gap:14px;grid-template-columns:repeat(2,1fr)}}
   .why{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
   .why img,.why video{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:#eee}
   .why .body{padding:9px 10px 12px}
@@ -149,11 +149,30 @@
   /* ===== Pack + Benefits side by side ===== */
   .pb-grid{display:grid;gap:14px;grid-template-columns:1fr}
   @media(min-width:760px){.pb-grid{grid-template-columns:1.15fr .85fr;align-items:start}}
-  .pack-card .prod-row{display:flex;gap:16px;align-items:center;margin-bottom:14px}
-  .pack-card .prod-row img{width:118px;height:118px;object-fit:cover;border-radius:14px;border:1px solid var(--line);flex:0 0 auto;background:#fff}
+  .pack-card .prod-row{display:flex;gap:18px;align-items:center;margin-bottom:0}
+  .pack-card .prod-row img{width:176px;height:176px;object-fit:cover;border-radius:16px;border:1px solid var(--line);flex:0 0 auto;background:#fff}
+  @media(max-width:560px){.pack-card .prod-row{flex-direction:column;text-align:center} .pack-card .prod-row img{width:150px;height:150px}}
   .shop-btn{display:inline-flex;align-items:center;gap:7px;background:var(--green);color:#fff;font-weight:700;font-size:.86rem;padding:10px 16px;border-radius:999px;text-decoration:none;white-space:nowrap}
   .shop-btn:hover{background:var(--green-d)}
   .shop-btn svg{width:15px;height:15px}
+
+  /* ===== Must Say ===== */
+  .mustsay{display:flex;flex-direction:column;gap:12px}
+  .ms-group{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 16px}
+  .ms-label{font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--green-d);margin-bottom:8px}
+  .ms-group li{font-size:.9rem;margin-bottom:8px}
+  .ms-group li:last-child{margin-bottom:0}
+
+  /* ===== Five fibers row ===== */
+  .fiber-wrap{margin-top:26px}
+  .fiber-grid{display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}
+  @media(min-width:760px){.fiber-grid{grid-template-columns:repeat(5,1fr);gap:12px}}
+  .fiber-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 12px;text-align:center}
+  .fiber-card img{width:76px;height:76px;object-fit:contain;border-radius:50%;margin:0 auto 8px;display:block}
+  .fiber-card h4{font-size:.82rem;font-weight:700;margin-bottom:5px;line-height:1.25}
+  .fiber-card p{font-size:.76rem;line-height:1.4;margin:0;color:var(--ink2)}
+  .chip-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .chip{background:var(--green-soft);color:var(--green-d);border-radius:10px;padding:9px 13px;font-size:.82rem;line-height:1.4;flex:1 1 240px}
 
   /* ===== Content 3-column workspace ===== */
   .cw{display:grid;gap:14px;grid-template-columns:1fr}
@@ -271,32 +290,6 @@
   .chal-btn:hover{transform:translateY(-1px)}
   .chal-btn svg{width:14px;height:14px}
   @media(max-width:520px){.chal-banner{gap:8px;padding:8px 10px}.chal-btn{font-size:.72rem;padding:7px 12px}.chal-track span{font-size:.76rem;padding-right:36px}}
-
-  /* ===== YouTube source material ===== */
-  .yt-ref{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:0 0 18px}
-  .yt-kicker{font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--green);margin-bottom:8px}
-  .yt-ref h3{font-size:1.02rem;font-weight:800;letter-spacing:-.01em;margin:0 0 6px;line-height:1.32}
-  .yt-ref .yt-sub{font-size:.84rem;color:var(--ink2);margin-bottom:12px;line-height:1.5}
-  .yt-player{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden;cursor:pointer;border:1px solid var(--line)}
-  .yt-player img{width:100%;height:100%;object-fit:cover;display:block}
-  .yt-play{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.32))}
-  .yt-play span{width:60px;height:60px;border-radius:50%;background:rgba(0,0,0,.66);color:#fff;display:grid;place-items:center;font-size:1.05rem;box-shadow:0 6px 18px rgba(0,0,0,.3);transition:background .15s ease}
-  .yt-player:hover .yt-play span{background:var(--green)}
-  .yt-frame{position:absolute;inset:0}
-  .yt-frame iframe{width:100%;height:100%;border:0;display:block}
-  .yt-player.playing{cursor:default}
-  .yt-player.playing .yt-play,.yt-player.playing img{display:none}
-  .yt-meta{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;font-size:.78rem;color:var(--ink2);margin-top:9px}
-  .yt-meta a{color:var(--green-d);font-weight:700;text-decoration:none}
-  .yt-meta a:hover{text-decoration:underline}
-  .yt-cites{display:flex;flex-direction:column;gap:8px;margin-top:13px}
-  .yt-cite{display:flex;gap:10px;align-items:flex-start;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
-  .yt-cite .q{flex:1;font-size:.85rem;line-height:1.5;color:var(--ink)}
-  .yt-cite .q .stamp{display:inline-block;font-size:.72rem;font-weight:800;color:var(--green-d);background:var(--green-soft);border-radius:999px;padding:1px 7px;margin-left:4px;white-space:nowrap}
-  .yt-ts{flex:0 0 auto;align-self:center;font-size:.78rem;font-weight:800;color:var(--green-d);text-decoration:none;border:1px solid var(--green);border-radius:999px;padding:5px 11px;white-space:nowrap}
-  .yt-ts:hover{background:var(--green-soft)}
-  .yt-note{font-size:.74rem;color:var(--ink3);margin-top:10px;line-height:1.45}
-  @media(max-width:560px){.yt-cite{flex-direction:column;gap:8px}.yt-ts{align-self:flex-start}.yt-player .yt-play span{width:50px;height:50px}}
 
   /* ===== XMAS LAYER ===== */
   :root{--xmas-pine:#0E4D2E;--xmas-pine-d:#08301C;--xmas-red:#C5283D;--xmas-gold:#F5A623}
@@ -430,7 +423,7 @@
 <nav class="nav"><div class="wrap">
   <a href="#about"><span class="t-es">Sobre nosotros</span><span class="t-en" hidden>About</span></a>
   <a href="#pack"><span class="t-es">El paquete</span><span class="t-en" hidden>The Pack</span></a>
-  <a href="#benefits"><span class="t-es">Beneficios</span><span class="t-en" hidden>Benefits</span></a>
+  <a href="#benefits"><span class="t-es">Must Say</span><span class="t-en" hidden>Must Say</span></a>
   <a href="#why"><span class="t-es">Por qué es diferente</span><span class="t-en" hidden>Why It's Different</span></a>
   <a href="#content"><span class="t-es">Videos recomendados</span><span class="t-en" hidden>Recommended Videos</span></a>
   <a href="#offer"><span class="t-es">Oferta</span><span class="t-en" hidden>Offer</span></a>
@@ -471,20 +464,35 @@
           </a>
         </div>
       </div>
-      <ul>
-        <li><span class="t-es">Un suplemento de fibra prebiótica claro y sin sabor que favorece la regularidad, alivia la hinchazón, promueve la salud digestiva y ayuda a aumentar la saciedad, todo en un sencillo stick diario.</span><span class="t-en" hidden>A clear, flavorless prebiotic fiber supplement that supports regularity, eases bloating, promotes digestive health, and helps increase fullness—all in one easy daily stick.</span></li>
-        <li><span class="t-es">Cada stick contiene <strong>4</strong> tipos de prebióticos, <strong>5</strong> tipos de fibras y superalimentos, y <strong>6</strong> gramos de fibra, el equivalente a la fibra de <strong>20 frambuesas</strong>. Es No-GMO y bajo en FODMAP.</span><span class="t-en" hidden>Each stick contains <strong>4</strong> kinds of prebiotics, <strong>5</strong> kinds of fibers &amp;Superfood adn <strong>6</strong> gram of fibers, —the equivalent of the fiber in <strong>20 raspberries</strong>. It is Non-GMO, Low-FODMAP.</span></li>
-        <li><span class="t-es">Mezcla un stick en tu bebida favorita cada día para una forma sencilla y cómoda de añadir más fibra a tu rutina.</span><span class="t-en" hidden>Mix one stick into your favorite drink daily for a simple, convenient way to add more fiber to your routine.</span></li>
-      </ul>
     </div>
 
     <div id="benefits">
-      <div class="sec-tag"><span class="t-es">Beneficios</span><span class="t-en" hidden>Benefits</span></div>
-      <div class="benefits">
-        <div class="benefit"><span class="t-es"><strong>Ayuda a aliviar</strong> la hinchazón y las molestias digestivas, para lograr el <strong>vientre plano</strong></span><span class="t-en" hidden><strong>Helps ease</strong> bloating and digestive discomfort, to ensure you have the <strong>flat tummy</strong></span></div>
-        <div class="benefit"><span class="t-es"><strong>Favorece</strong> las evacuaciones regulares.</span><span class="t-en" hidden><strong>Supports</strong> regular bowel movements.</span></div>
-        <div class="benefit"><span class="t-es"><strong>Promueve</strong> un microbioma intestinal saludable.</span><span class="t-en" hidden><strong>Promotes</strong> a healthy gut microbiome.</span></div>
-        <div class="benefit"><span class="t-es"><strong>Ayuda a aumentar</strong> la saciedad y calma el ruido de la comida.</span><span class="t-en" hidden><strong>Helps increase</strong> fullness and shut the food noise.</span></div>
+      <div class="sec-tag"><span class="t-es">Must Say · Lo esencial</span><span class="t-en" hidden>Must Say · The Essentials</span></div>
+      <div class="mustsay">
+        <div class="ms-group">
+          <div class="ms-label"><span class="t-es">Beneficio</span><span class="t-en" hidden>Benefit</span></div>
+          <ul>
+            <li><span class="t-es">Apoya la regularidad digestiva y una sensación más ligera y cómoda después de comer.</span><span class="t-en" hidden>Supports regular digestion and a lighter, more comfortable feeling after meals.</span></li>
+            <li><span class="t-es">Ayuda a alargar la saciedad y calmar el antojo de la tarde.</span><span class="t-en" hidden>Helps extend fullness and calm afternoon cravings.</span></li>
+            <li><span class="t-es">La fibra prebiótica apoya un microbioma intestinal saludable.</span><span class="t-en" hidden>Prebiotic fiber supports a healthy gut microbiome.</span></li>
+          </ul>
+        </div>
+        <div class="ms-group">
+          <div class="ms-label"><span class="t-es">Motivo para creer</span><span class="t-en" hidden>Reason to Believe</span></div>
+          <ul>
+            <li><span class="t-es">Un stick trae <strong>6 g de fibra de 5 fuentes</strong> y <strong>4 prebióticos</strong>; cinco fibras con trabajos distintos.</span><span class="t-en" hidden>One stick delivers <strong>6g of fiber from 5 sources</strong> and <strong>4 prebiotics</strong> — five fibers with different jobs.</span></li>
+            <li><span class="t-es">Sin azúcar, sin edulcorantes ni colorantes; sin sabor y sin grumos, se mezcla en café, agua, smoothie o yogur.</span><span class="t-en" hidden>No sugar, no sweeteners, no artificial colors; tasteless with no clumps — mixes into coffee, water, smoothies or yogurt.</span></li>
+            <li><span class="t-es">Las fibras principales cuentan con investigación clínica y de terceros; es un hábito diario de largo plazo, no un estimulante.</span><span class="t-en" hidden>Core fibers are backed by third-party and clinical research; a long-term daily habit, not a stimulant.</span></li>
+          </ul>
+        </div>
+        <div class="ms-group">
+          <div class="ms-label"><span class="t-es">Experiencia</span><span class="t-en" hidden>Experience</span></div>
+          <ul>
+            <li><span class="t-es">Cuéntalo como tu experiencia personal: menos hinchazón y vientre más ligero; los resultados pueden variar.</span><span class="t-en" hidden>Frame it as your personal experience: less bloating, a lighter stomach; individual results may vary.</span></li>
+            <li><span class="t-es">Muéstralo en una bebida que ya tomas: abre un stick y listo, en casa o fuera.</span><span class="t-en" hidden>Show it in a drink you already have: tear open one stick and go — at home or on the go.</span></li>
+            <li><span class="t-es">No es laxante ni pastilla para adelgazar; apoya la digestión a través de la dieta diaria.</span><span class="t-en" hidden>It's not a laxative or a weight-loss pill; it supports digestion through your daily diet.</span></li>
+          </ul>
+        </div>
       </div>
     </div>
   </div>
@@ -503,10 +511,10 @@
       </div>
     </div>
     <div class="why">
-      <video controls preload="metadata" playsinline poster="assets/why-2.webp" data-fallback="assets/why-2.webp" src="videos/oil-demo.mp4"></video>
+      <video controls preload="metadata" playsinline poster="assets/why-3.webp" data-fallback="assets/why-3.webp" src="videos/comparison-solubility.mp4"></video>
       <div class="body">
-        <h3><span class="t-es">Absorción de aceite</span><span class="t-en" hidden>Oil-absorption</span></h3>
-        <p><span class="t-es">Une y elimina el aceite, aliviando la sensación grasienta y pesada después de comer.</span><span class="t-en" hidden>Binds to and carries away oil, easing the greasy, heavy feeling after a meal.</span></p>
+        <h3><span class="t-es">Fácil de mezclar, sin sabor y sin azúcar, a diferencia de las gomitas o la jalea</span><span class="t-en" hidden>Easy to mix, flavorless, and no sugar like gummies/jelly format</span></h3>
+        <p><span class="t-es">Se mezcla fácilmente, sin sabor y sin azúcar: sin un paso extra en tu rutina.</span><span class="t-en" hidden>Mixes easily, flavorless, no sugar—no extra step in your routine.</span></p>
         <details class="fold">
           <summary><span class="t-es">Pasos de la comparación de fácil disolución</span><span class="t-en" hidden>Easy-Dissolve comparison steps</span> <span class="chev">›</span></summary>
           <div class="note" style="margin-top:6px">
@@ -522,41 +530,45 @@
         </details>
       </div>
     </div>
-    <div class="why">
-      <video controls preload="metadata" playsinline poster="assets/why-3.webp" data-fallback="assets/why-3.webp" src="videos/comparison-solubility.mp4"></video>
-      <div class="body">
-        <h3><span class="t-es">Fácil de mezclar, sin sabor y sin azúcar, a diferencia de las gomitas o la jalea</span><span class="t-en" hidden>Easy to mix, flavorless, and no sugar like gummies/jelly format</span></h3>
-        <p><span class="t-es">Se mezcla fácilmente, sin sabor y sin azúcar: sin un paso extra en tu rutina.</span><span class="t-en" hidden>Mixes easily, flavorless, no sugar—no extra step in your routine.</span></p>
+  </div>
+
+  <div class="fiber-wrap">
+    <div class="vsub"><span class="t-es">Cinco fibras, cinco trabajos</span><span class="t-en" hidden>Five fibers, five jobs</span></div>
+    <div class="fiber-grid">
+      <div class="fiber-card">
+        <img src="assets/fiber-psyllium.webp" alt="Psyllium husk illustration" loading="lazy">
+        <h4><span class="t-es">Cáscara de psyllium natural</span><span class="t-en" hidden>Natural Psyllium Husk</span></h4>
+        <p><span class="t-es">Favorece la saciedad y una regularidad sin esfuerzo.</span><span class="t-en" hidden>Promotes fullness and effortless regularity.</span></p>
       </div>
+      <div class="fiber-card">
+        <img src="assets/fiber-phgg.webp" alt="PHGG soluble fiber illustration" loading="lazy">
+        <h4>PHGG</h4>
+        <p><span class="t-es">Prebiótico Low-FODMAP; fermenta lento, no hincha ni da gases, suave para intestinos sensibles.</span><span class="t-en" hidden>Low-FODMAP prebiotic; ferments slowly, no bloat or gas, gentle on sensitive guts.</span></p>
+      </div>
+      <div class="fiber-card">
+        <img src="assets/fiber-fos.webp" alt="FOS prebiotic fiber illustration" loading="lazy">
+        <h4>FOS</h4>
+        <p><span class="t-es">Fibra vegetal de bajo índice glucémico que alimenta a las bacterias buenas.</span><span class="t-en" hidden>Low-glycemic plant fiber that nourishes essential healthy bacteria.</span></p>
+      </div>
+      <div class="fiber-card">
+        <img src="assets/fiber-fibersol.webp" alt="Fibersol illustration" loading="lazy">
+        <h4>Fibersol<sup>®</sup></h4>
+        <p><span class="t-es">Favorece la regularidad y una saciedad más prolongada.</span><span class="t-en" hidden>Supports regularity and longer fullness.</span></p>
+      </div>
+      <div class="fiber-card">
+        <img src="assets/fiber-bean.webp" alt="White kidney bean fiber illustration" loading="lazy">
+        <h4><span class="t-es">Fibra de judía blanca</span><span class="t-en" hidden>White Kidney Bean Fiber</span></h4>
+        <p><span class="t-es">Fibra microporosa que ayuda a reducir la absorción de grasa.</span><span class="t-en" hidden>Microporous fiber that supports lower fat absorption.</span></p>
+      </div>
+    </div>
+    <div class="chip-row">
+      <span class="chip"><span class="t-es">Cubre regularidad, microbiota y control del apetito a la vez: no es solo “para el estreñimiento”.</span><span class="t-en" hidden>Covers regularity, microbiome and appetite control at once — not just “for constipation.”</span></span></span>
+      <span class="chip"><span class="t-es">Suave y sostenible: un suplemento diario a largo plazo, no un estimulante.</span><span class="t-en" hidden>Gentle and sustainable: a daily supplement for the long haul, not a stimulant.</span></span></span>
+      <span class="chip"><span class="t-es">Fórmula limpia: sin azúcar, sin edulcorantes ni colorantes; sin sabor y sin grumos.</span><span class="t-en" hidden>Clean formula: no sugar, no sweeteners, no artificial colors; tasteless and dissolves with no clumps.</span></span></span>
+      <span class="chip"><span class="t-es">Respaldo científico: investigación de terceros y clínica detrás de las fibras principales.</span><span class="t-en" hidden>Backed by science: third-party and clinical research behind the core fibers.</span></span></span>
     </div>
   </div>
 </section>
-
-    <div class="yt-ref">
-  <div class="yt-kicker"><span class="t-es">Fuente citada &middot; YouTube</span><span class="t-en" hidden>Source material &middot; YouTube</span></div>
-  <h3><span class="t-es">Harley Pasternak sobre el desayuno, la fibra y su rutina diaria</span><span class="t-en" hidden>Harley Pasternak on breakfast, fiber and his daily routine</span></h3>
-  <p class="yt-sub"><span class="t-es">Toca la portada para ver la entrevista dentro de esta p&aacute;gina. Los dos momentos citados abajo llevan el reproductor directo a ese minuto.</span><span class="t-en" hidden>Tap the cover to play the interview inside this page. The two cited moments below jump the player straight to that timestamp.</span></p>
-  <div class="yt-player" data-vid="-K3s9Hu6kis" data-start="665">
-    <img src="assets/yt-harley-1.jpg" alt="Harley Pasternak interview on YouTube" loading="lazy">
-    <div class="yt-frame"></div>
-    <span class="yt-play" aria-hidden="true"><span>&#9654;</span></span>
-  </div>
-  <div class="yt-meta">
-    <span><span class="t-es">Well with Arielle Lorre &middot; Harley Pasternak</span><span class="t-en" hidden>Well with Arielle Lorre &middot; Harley Pasternak</span></span>
-    <a href="https://www.youtube.com/watch?v=-K3s9Hu6kis&amp;t=665s" target="_blank" rel="noopener"><span class="t-es">Ver en YouTube</span><span class="t-en" hidden>Watch on YouTube</span> &#8599;</a>
-  </div>
-  <div class="yt-cites">
-    <div class="yt-cite">
-      <div class="q"><span class="t-es">&laquo;La fibra lo es todo.&raquo; &mdash; por qu&eacute; el desayuno debe priorizar la nutrici&oacute;n.</span><span class="t-en" hidden>&ldquo;Fiber is everything.&rdquo; &mdash; on why breakfast has to be nutrition-first.</span> <span class="stamp">10:20</span></div>
-      <a class="yt-ts" href="https://www.youtube.com/watch?v=-K3s9Hu6kis&amp;t=620s" data-vid="-K3s9Hu6kis" data-start="620" data-cover="assets/yt-harley-1.jpg"><span class="t-es">Ver 10:20</span><span class="t-en" hidden>Play 10:20</span></a>
-    </div>
-    <div class="yt-cite">
-      <div class="q"><span class="t-es">Sobre su propia dieta diaria (incluida su tortita saludable) cuenta que a&ntilde;ade un stick de Wonderbiotics a su caf&eacute; o a su comida.</span><span class="t-en" hidden>On his own daily diet (including his healthy pancake) he says he adds a Wonderbiotics fiber stick to his coffee or to his food.</span> <span class="stamp">11:05</span></div>
-      <a class="yt-ts" href="https://www.youtube.com/watch?v=-K3s9Hu6kis&amp;t=665s" data-vid="-K3s9Hu6kis" data-start="665" data-cover="assets/yt-harley-1.jpg"><span class="t-es">Ver 11:05</span><span class="t-en" hidden>Play 11:05</span></a>
-    </div>
-  </div>
-  <p class="yt-note"><span class="t-es">Ambos momentos provienen de la misma entrevista con Harley Pasternak. Los enlaces abren el video original en YouTube en ese minuto.</span><span class="t-en" hidden>Both moments come from the same interview with Harley Pasternak. The links open the original YouTube video at the cited minute.</span></p>
-</div>
 
 <!-- ===== CONTENT ===== -->
 <section id="content">
@@ -1377,34 +1389,6 @@ document.querySelectorAll('video[data-fallback]').forEach(function(v){
   var saved='es';
   try{ saved=localStorage.getItem('fiber-lang')||'es'; }catch(e){}
   setLang(saved==='en'?'en':'es');
-})();
-</script>
-
-<script>
-(function(){
-  Array.prototype.forEach.call(document.querySelectorAll('.yt-ref'), function(block){
-    var wrap = block.querySelector('.yt-player');
-    if(!wrap) return;
-    var img = wrap.querySelector('img');
-    var frame = wrap.querySelector('.yt-frame');
-    function play(id, start, cover){
-      if(cover && img) img.src = cover;
-      frame.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?start=' + start +
-        '&autoplay=1&rel=0&modestbranding=1" title="YouTube reference" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
-      wrap.classList.add('playing');
-    }
-    wrap.addEventListener('click', function(){
-      if(wrap.classList.contains('playing')) return;
-      play(wrap.getAttribute('data-vid'), wrap.getAttribute('data-start') || 0, null);
-    });
-    Array.prototype.forEach.call(block.querySelectorAll('.yt-ts'), function(el){
-      el.addEventListener('click', function(e){
-        e.preventDefault();
-        play(el.getAttribute('data-vid'), el.getAttribute('data-start') || 0, el.getAttribute('data-cover'));
-        wrap.scrollIntoView({behavior:'smooth', block:'center'});
-      });
-    });
-  });
 })();
 </script>
 
